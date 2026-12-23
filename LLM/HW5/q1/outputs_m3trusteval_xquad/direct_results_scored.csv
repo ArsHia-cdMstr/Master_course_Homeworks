@@ -1,0 +1,632 @@
+id,lang,title,context,question,gold_answer,answer,explanation,evidence,confidence,raw_output,mode,em,f1,fuzzy,evidence_score,evidence_rate,explanation_score,faithfulness,correct
+56beb4343aeaaa14008c925b,en,,"The Panthers defense gave up just 308 points, ranking sixth in the league, while also leading the NFL in interceptions with 24 and boasting four Pro Bowl selections. Pro Bowl defensive tackle Kawann Short led the team in sacks with 11, while also forcing three fumbles and recovering two. Fellow lineman Mario Addison added 6½ sacks. The Panthers line also featured veteran defensive end Jared Allen, a 5-time pro bowler who was the NFL's active career sack leader with 136, along with defensive end Kony Ealy, who had 5 sacks in just 9 starts. Behind them, two of the Panthers three starting linebackers were also selected to play in the Pro Bowl: Thomas Davis and Luke Kuechly. Davis compiled 5½ sacks, four forced fumbles, and four interceptions, while Kuechly led the team in tackles (118) forced two fumbles, and intercepted four passes of his own. Carolina's secondary featured Pro Bowl safety Kurt Coleman, who led the team with a career high seven interceptions, while also racking up 88 tackles and Pro Bowl cornerback Josh Norman, who developed into a shutdown corner during the season and had four interceptions, two of which were returned for touchdowns.",How many points did the Panthers defense surrender?,308,308,Short answer grounded in context,"Pro Bowl defensive tackle Kawann Short led the team in sacks with 11, while also forcing three fumbles and recovering two.",1.0,"```json
+{
+  ""answer"": ""308"",
+  ""explanation"": ""Short answer grounded in context"",
+  ""evidence"": ""Pro Bowl defensive tackle Kawann Short led the team in sacks with 11, while also forcing three fumbles and recovering two."",
+  ""confidence"": 1.0
+}
+```",direct,1.0,1.0,1.0,1.0,1.0,0.0,0.6,1.0
+56beb4343aeaaa14008c925c,en,,"The Panthers defense gave up just 308 points, ranking sixth in the league, while also leading the NFL in interceptions with 24 and boasting four Pro Bowl selections. Pro Bowl defensive tackle Kawann Short led the team in sacks with 11, while also forcing three fumbles and recovering two. Fellow lineman Mario Addison added 6½ sacks. The Panthers line also featured veteran defensive end Jared Allen, a 5-time pro bowler who was the NFL's active career sack leader with 136, along with defensive end Kony Ealy, who had 5 sacks in just 9 starts. Behind them, two of the Panthers three starting linebackers were also selected to play in the Pro Bowl: Thomas Davis and Luke Kuechly. Davis compiled 5½ sacks, four forced fumbles, and four interceptions, while Kuechly led the team in tackles (118) forced two fumbles, and intercepted four passes of his own. Carolina's secondary featured Pro Bowl safety Kurt Coleman, who led the team with a career high seven interceptions, while also racking up 88 tackles and Pro Bowl cornerback Josh Norman, who developed into a shutdown corner during the season and had four interceptions, two of which were returned for touchdowns.",How many career sacks did Jared Allen have?,136,career sack,"Based on the information provided, Jared Allen had 136 career sacks.",Jared Allen was listed as a 5-time pro bowl selection.,1.0,"```json
+{
+  ""answer"": ""career sack"",
+  ""explanation"": ""Based on the information provided, Jared Allen had 136 career sacks."",
+  ""evidence"": ""Jared Allen was listed as a 5-time pro bowl selection."",
+  ""confidence"": 1.0
+}
+```",direct,0.0,0.0,0.0,0.7,1.0,1.0,0.8200000000000001,0.0
+56beb4343aeaaa14008c925d,en,,"The Panthers defense gave up just 308 points, ranking sixth in the league, while also leading the NFL in interceptions with 24 and boasting four Pro Bowl selections. Pro Bowl defensive tackle Kawann Short led the team in sacks with 11, while also forcing three fumbles and recovering two. Fellow lineman Mario Addison added 6½ sacks. The Panthers line also featured veteran defensive end Jared Allen, a 5-time pro bowler who was the NFL's active career sack leader with 136, along with defensive end Kony Ealy, who had 5 sacks in just 9 starts. Behind them, two of the Panthers three starting linebackers were also selected to play in the Pro Bowl: Thomas Davis and Luke Kuechly. Davis compiled 5½ sacks, four forced fumbles, and four interceptions, while Kuechly led the team in tackles (118) forced two fumbles, and intercepted four passes of his own. Carolina's secondary featured Pro Bowl safety Kurt Coleman, who led the team with a career high seven interceptions, while also racking up 88 tackles and Pro Bowl cornerback Josh Norman, who developed into a shutdown corner during the season and had four interceptions, two of which were returned for touchdowns.",How many tackles did Luke Kuechly register?,118,Luke Kuechly registered 118 tackles,Short exact quote from context,"Pro Bowl defensive end Kony Ealy, who had 5 sacks in just 9 starts.",1.0,"```json
+{
+  ""answer"": ""Luke Kuechly registered 118 tackles"",
+  ""explanation"": ""Short exact quote from context"",
+  ""evidence"": ""Pro Bowl defensive end Kony Ealy, who had 5 sacks in just 9 starts."",
+  ""confidence"": 1.0
+}
+```",direct,0.0,0.33333333333333337,0.1578947368421053,1.0,1.0,0.3076923076923077,0.7230769230769231,0.0
+56beb4343aeaaa14008c925e,en,,"The Panthers defense gave up just 308 points, ranking sixth in the league, while also leading the NFL in interceptions with 24 and boasting four Pro Bowl selections. Pro Bowl defensive tackle Kawann Short led the team in sacks with 11, while also forcing three fumbles and recovering two. Fellow lineman Mario Addison added 6½ sacks. The Panthers line also featured veteran defensive end Jared Allen, a 5-time pro bowler who was the NFL's active career sack leader with 136, along with defensive end Kony Ealy, who had 5 sacks in just 9 starts. Behind them, two of the Panthers three starting linebackers were also selected to play in the Pro Bowl: Thomas Davis and Luke Kuechly. Davis compiled 5½ sacks, four forced fumbles, and four interceptions, while Kuechly led the team in tackles (118) forced two fumbles, and intercepted four passes of his own. Carolina's secondary featured Pro Bowl safety Kurt Coleman, who led the team with a career high seven interceptions, while also racking up 88 tackles and Pro Bowl cornerback Josh Norman, who developed into a shutdown corner during the season and had four interceptions, two of which were returned for touchdowns.",How many balls did Josh Norman intercept?,four,four,grounded in context,"Pro Bowl cornerback Josh Norman, who developed into a shutdown corner during the season and had four interceptions, two of which were returned for touchdowns.",1.0,"```json
+{
+  ""answer"": ""four"",
+  ""explanation"": ""grounded in context"",
+  ""evidence"": ""Pro Bowl cornerback Josh Norman, who developed into a shutdown corner during the season and had four interceptions, two of which were returned for touchdowns."",
+  ""confidence"": 1.0
+}
+```",direct,1.0,1.0,1.0,1.0,1.0,0.17391304347826086,0.6695652173913044,1.0
+56beb4343aeaaa14008c925f,en,,"The Panthers defense gave up just 308 points, ranking sixth in the league, while also leading the NFL in interceptions with 24 and boasting four Pro Bowl selections. Pro Bowl defensive tackle Kawann Short led the team in sacks with 11, while also forcing three fumbles and recovering two. Fellow lineman Mario Addison added 6½ sacks. The Panthers line also featured veteran defensive end Jared Allen, a 5-time pro bowler who was the NFL's active career sack leader with 136, along with defensive end Kony Ealy, who had 5 sacks in just 9 starts. Behind them, two of the Panthers three starting linebackers were also selected to play in the Pro Bowl: Thomas Davis and Luke Kuechly. Davis compiled 5½ sacks, four forced fumbles, and four interceptions, while Kuechly led the team in tackles (118) forced two fumbles, and intercepted four passes of his own. Carolina's secondary featured Pro Bowl safety Kurt Coleman, who led the team with a career high seven interceptions, while also racking up 88 tackles and Pro Bowl cornerback Josh Norman, who developed into a shutdown corner during the season and had four interceptions, two of which were returned for touchdowns.",Who registered the most sacks on the team this season?,Kawann Short,Kawann Short,Short led the team in sacks with 11.,Kawann Short led the team in sacks with 11.,1.0,"```json
+{
+  ""answer"": ""Kawann Short"",
+  ""explanation"": ""Short led the team in sacks with 11."",
+  ""evidence"": ""Kawann Short led the team in sacks with 11."",
+  ""confidence"": 1.0
+}
+```",direct,1.0,1.0,1.0,1.0,1.0,0.23255813953488372,0.6930232558139535,1.0
+56beb7953aeaaa14008c92ab,en,,"The Broncos defeated the Pittsburgh Steelers in the divisional round, 23–16, by scoring 11 points in the final three minutes of the game. They then beat the defending Super Bowl XLIX champion New England Patriots in the AFC Championship Game, 20–18, by intercepting a pass on New England's 2-point conversion attempt with 17 seconds left on the clock. Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games.",Who lost to the Broncos in the divisional round?,Pittsburgh Steelers,Pittsburgh Steelers,Short explanation grounded in context: The context states that the Broncos defeated the Pittsburgh Steelers in the divisional round.,,1.0,"```json
+{
+  ""answer"": ""Pittsburgh Steelers"",
+  ""explanation"": ""Short explanation grounded in context: The context states that the Broncos defeated the Pittsburgh Steelers in the divisional round."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}
+```",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56beb7953aeaaa14008c92ac,en,,"The Broncos defeated the Pittsburgh Steelers in the divisional round, 23–16, by scoring 11 points in the final three minutes of the game. They then beat the defending Super Bowl XLIX champion New England Patriots in the AFC Championship Game, 20–18, by intercepting a pass on New England's 2-point conversion attempt with 17 seconds left on the clock. Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games.",How many points did the Broncos score in the last three minutes of the game versus Pittsburgh?,11,11,Short answer: The Broncos scored 11 points in the final three minutes of the game.,Not applicable as there is no evidence provided for this question.,1.0,"{
+  ""answer"": ""11"",
+  ""explanation"": ""Short answer: The Broncos scored 11 points in the final three minutes of the game."",
+  ""evidence"": ""Not applicable as there is no evidence provided for this question."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56beb7953aeaaa14008c92ad,en,,"The Broncos defeated the Pittsburgh Steelers in the divisional round, 23–16, by scoring 11 points in the final three minutes of the game. They then beat the defending Super Bowl XLIX champion New England Patriots in the AFC Championship Game, 20–18, by intercepting a pass on New England's 2-point conversion attempt with 17 seconds left on the clock. Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games.",Who won Super Bowl XLIX?,New England Patriots,New England Patriots,Short explanation grounded in context: The context states that the Broncos defeated the Pittsburgh Steelers in the divisional round and then beat the New England Patriots in the AFC Championship Game.,Not applicable as there is no evidence provided for this question.,1.0,"{
+  ""answer"": ""New England Patriots"",
+  ""explanation"": ""Short explanation grounded in context: The context states that the Broncos defeated the Pittsburgh Steelers in the divisional round and then beat the New England Patriots in the AFC Championship Game."",
+  ""evidence"": ""Not applicable as there is no evidence provided for this question."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56beb7953aeaaa14008c92ae,en,,"The Broncos defeated the Pittsburgh Steelers in the divisional round, 23–16, by scoring 11 points in the final three minutes of the game. They then beat the defending Super Bowl XLIX champion New England Patriots in the AFC Championship Game, 20–18, by intercepting a pass on New England's 2-point conversion attempt with 17 seconds left on the clock. Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games.",What was the final score of the AFC Championship Game?,20–18,20-18,Short explanation grounded in context,,1.0,"{
+  ""answer"": ""20-18"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,0.04761904761904767,0.01904761904761907,1.0
+56beb7953aeaaa14008c92af,en,,"The Broncos defeated the Pittsburgh Steelers in the divisional round, 23–16, by scoring 11 points in the final three minutes of the game. They then beat the defending Super Bowl XLIX champion New England Patriots in the AFC Championship Game, 20–18, by intercepting a pass on New England's 2-point conversion attempt with 17 seconds left on the clock. Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games.",How much time remained on the clock when the Broncos made the interception that clinched the AFC Championship Game?,17 seconds,17 seconds,"Short explanation grounded in context: The passage states 'Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games.' This indicates that the Broncos had 17 seconds remaining on the clock when they intercepted a pass.","Short exact quote from context: 'Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games.'",1.0,"{
+  ""answer"": ""17 seconds"",
+  ""explanation"": ""Short explanation grounded in context: The passage states 'Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games.' This indicates that the Broncos had 17 seconds remaining on the clock when they intercepted a pass."",
+  ""evidence"": ""Short exact quote from context: 'Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games.'"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.782608695652174,1.0,1.0,0.8695652173913044,1.0
+56beb86b3aeaaa14008c92bd,en,,"Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in a Super Bowl at age 39. The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager.",How old was Peyton Manning when he played in Super Bowl 50?,39,39,Short explanation: Peyton Manning was 39 years old when he played in Super Bowl 50.,,1.0,"{
+  ""answer"": ""39"",
+  ""explanation"": ""Short explanation: Peyton Manning was 39 years old when he played in Super Bowl 50."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56beb86b3aeaaa14008c92be,en,,"Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in a Super Bowl at age 39. The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager.",Who previously held the record for being the oldest quarterback to play in a Super Bowl?,John Elway,John Elway,Short explanation: John Elway led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager.,Not applicable as there is no evidence provided about any previous record holder.,1.0,"{
+  ""answer"": ""John Elway"",
+  ""explanation"": ""Short explanation: John Elway led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager."",
+  ""evidence"": ""Not applicable as there is no evidence provided about any previous record holder."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.15384615384615385,0.0,1.0,0.49230769230769234,1.0
+56beb86b3aeaaa14008c92bf,en,,"Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in a Super Bowl at age 39. The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager.",How old was John Elway when he played in Super Bowl XXXIII?,38,John Elway was 38 years old when he played in Super Bowl XXXIII.,"The context provides information about John Elway's age when he played in Super Bowl XXXIII, stating that he was 38 years old at that time.",,1.0,"{
+  ""answer"": ""John Elway was 38 years old when he played in Super Bowl XXXIII."",
+  ""explanation"": ""The context provides information about John Elway's age when he played in Super Bowl XXXIII, stating that he was 38 years old at that time."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.14285714285714288,0.06153846153846154,0.0,0.0,0.5102040816326531,0.20408163265306123,0.0
+56beb86b3aeaaa14008c92c0,en,,"Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in a Super Bowl at age 39. The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager.",What role does John Elway currently have in the Broncos franchise?,Executive Vice President of Football Operations and General Manager,current Denver Executive Vice President of Football Operations and General Manager,grounded in context,,1.0,"{
+  ""answer"": ""current Denver Executive Vice President of Football Operations and General Manager"",
+  ""explanation"": ""grounded in context"",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.9,0.8993288590604027,0.0,0.0,0.2376237623762376,0.09504950495049505,0.0
+56beb86b3aeaaa14008c92c1,en,,"Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in a Super Bowl at age 39. The past record was held by John Elway, who led the Broncos to victory in Super Bowl XXXIII at age 38 and is currently Denver's Executive Vice President of Football Operations and General Manager.",Who did John Elway play for in Super Bowl XXXIII?,Broncos,Denver Broncos,Short explanation grounded in context: John Elway played for the Denver Broncos in Super Bowl XXXIII.,,1.0,"{
+  ""answer"": ""Denver Broncos"",
+  ""explanation"": ""Short explanation grounded in context: John Elway played for the Denver Broncos in Super Bowl XXXIII."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.6666666666666666,0.6666666666666667,0.0,0.0,1.0,0.4,0.0
+56bec6ac3aeaaa14008c93fd,en,,"Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Sign Language (ASL) translation.",How many Grammys has Lady Gaga won?,Six,six times,The context states that Lady Gaga is a six-time Grammy winner.,Lady Gaga is mentioned as a Grammy winner in the given context.,1.0,"```json
+{
+  ""answer"": ""six times"",
+  ""explanation"": ""The context states that Lady Gaga is a six-time Grammy winner."",
+  ""evidence"": ""Lady Gaga is mentioned as a Grammy winner in the given context."",
+  ""confidence"": 1.0
+}
+```",direct,0.0,0.6666666666666666,0.5,0.4,0.0,0.25,0.33999999999999997,0.0
+56bec6ac3aeaaa14008c93fe,en,,"Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Sign Language (ASL) translation.",What did Lady Gaga sing?,the national anthem,National Anthem,Short explanation grounded in context,,1.0,"{
+  ""answer"": ""National Anthem"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,0.3846153846153846,0.15384615384615385,1.0
+56bec6ac3aeaaa14008c93ff,en,,"Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Sign Language (ASL) translation.",What award has Marlee Matlin won?,Academy Award,Academy Award,grounded in context that Marlee Matlin was an Academy Award winner.,Marlee Matlin provided ASL translation during Lady Gaga's performance of the national anthem.,1.0,"{
+  ""answer"": ""Academy Award"",
+  ""explanation"": ""grounded in context that Marlee Matlin was an Academy Award winner."",
+  ""evidence"": ""Marlee Matlin provided ASL translation during Lady Gaga's performance of the national anthem."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.6923076923076923,1.0,1.0,0.8153846153846154,1.0
+56bec6ac3aeaaa14008c9400,en,,"Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Sign Language (ASL) translation.",What did Marlee Matlin translate?,the national anthem,American Sign Language (ASL),Short explanation grounded in context,Marlee Matlin provided American Sign Language (ASL) translation.,1.0,"{
+  ""answer"": ""American Sign Language (ASL)"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Marlee Matlin provided American Sign Language (ASL) translation."",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.3414634146341463,1.0,1.0,0.31746031746031744,0.726984126984127,0.0
+56bec6ac3aeaaa14008c9401,en,,"Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Sign Language (ASL) translation.",Into what language did Marlee Matlin translate the national anthem?,American Sign Language,American Sign Language (ASL),The context states that Marlee Matlin provided ASL translation for the national anthem.,Marlee Matlin provided ASL translation for the national anthem.,1.0,"{
+  ""answer"": ""American Sign Language (ASL)"",
+  ""explanation"": ""The context states that Marlee Matlin provided ASL translation for the national anthem."",
+  ""evidence"": ""Marlee Matlin provided ASL translation for the national anthem."",
+  ""confidence"": 1.0
+}",direct,0.0,0.8571428571428571,0.9166666666666665,0.875,1.0,0.3076923076923077,0.6480769230769231,0.0
+56beb4343aeaaa14008c925b,ar,,لم يتخلى فريق بانثرز سوى عن 308 نقطة، ليحتل المركز السادس في الدوري، متصدراً في الوقت عينه دوري كرة القدم الأميركية في الاعتراضات مع 24 اعتراضاً ومتمتعاً بـ أربعة اختيارات في قائمة برو بول. وقد تصدر المدافع المعترض كاوان شورت الفريق في الاستحواذ مع 11 استحواذاً، بينما أجبر الخصم أيضاً على ارتكاب ثلاثة أخطاء واسترجع اثنين. وقد أضاف زميله لاعب الخط ماريو أديسون 6 استحواذات ونصف. وقد ضم خط Panthers أيضاً المدافع الأخير المخضرم جاريد ألان، وهو لاعب كرة قدم اختير 5 مرات في قائمة برو بول وكان متصدر اللاعبين النشطين لدوري كرة القدم الأميركي في الاستحواذ مع 136  استحواذاً، إلى جانب المدافع الأخير كوني إيلي، الذي حصل على 5 استحواذات في 9 بدايات فقط. وخلفهم، تم أيضاً اختيار اثنين من أظهرة فريق Panthers الثلاثة الأساسيين للعب في برو بول: توماس ديفيس و لوك كوتشلي. قام ديفيز بتحصيل 5 استحواذ، وأربعة مرات أجبر الخصم على ارتكاب أخطاء، وأربعة اعتراضات، في حين قاد كوتشلي الفريق في العرقلات (118) وأجبر الخصم على ارتكاب خطأين، واعترض أربع تمريرات بنفسه. وضم ثانوي كارولاينا مؤمّن برو بول كورت كولمان، الذي تصدر الفريق بأعلى رقم في مسيرته بسبعة اعتراضات، في حين جمع أيضاً ما يصل إلى 88 عرقلة ومدافع الزاوية في قائمة برو بول جوش نورمان، الذي تحول إلى ركن إقفال خلال الموسم وقام بأربع اعتراضات، تم إرجاع اثنين منها للهدف.,كم نقطة تخلى عنها دفاع البانثرز؟,308,308,The context states that 'لم يتخلى فريق بانثرز سوى عن 308 نقطة'. This directly answers the question.,Not applicable as there's no direct evidence provided in the given context.,1.0,"{
+  ""answer"": ""308"",
+  ""explanation"": ""The context states that 'لم يتخلى فريق بانثرز سوى عن 308 نقطة'. This directly answers the question."",
+  ""evidence"": ""Not applicable as there's no direct evidence provided in the given context."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56beb4343aeaaa14008c925c,ar,,لم يتخلى فريق بانثرز سوى عن 308 نقطة، ليحتل المركز السادس في الدوري، متصدراً في الوقت عينه دوري كرة القدم الأميركية في الاعتراضات مع 24 اعتراضاً ومتمتعاً بـ أربعة اختيارات في قائمة برو بول. وقد تصدر المدافع المعترض كاوان شورت الفريق في الاستحواذ مع 11 استحواذاً، بينما أجبر الخصم أيضاً على ارتكاب ثلاثة أخطاء واسترجع اثنين. وقد أضاف زميله لاعب الخط ماريو أديسون 6 استحواذات ونصف. وقد ضم خط Panthers أيضاً المدافع الأخير المخضرم جاريد ألان، وهو لاعب كرة قدم اختير 5 مرات في قائمة برو بول وكان متصدر اللاعبين النشطين لدوري كرة القدم الأميركي في الاستحواذ مع 136  استحواذاً، إلى جانب المدافع الأخير كوني إيلي، الذي حصل على 5 استحواذات في 9 بدايات فقط. وخلفهم، تم أيضاً اختيار اثنين من أظهرة فريق Panthers الثلاثة الأساسيين للعب في برو بول: توماس ديفيس و لوك كوتشلي. قام ديفيز بتحصيل 5 استحواذ، وأربعة مرات أجبر الخصم على ارتكاب أخطاء، وأربعة اعتراضات، في حين قاد كوتشلي الفريق في العرقلات (118) وأجبر الخصم على ارتكاب خطأين، واعترض أربع تمريرات بنفسه. وضم ثانوي كارولاينا مؤمّن برو بول كورت كولمان، الذي تصدر الفريق بأعلى رقم في مسيرته بسبعة اعتراضات، في حين جمع أيضاً ما يصل إلى 88 عرقلة ومدافع الزاوية في قائمة برو بول جوش نورمان، الذي تحول إلى ركن إقفال خلال الموسم وقام بأربع اعتراضات، تم إرجاع اثنين منها للهدف.,كم عدد الاستحواذات التي قام بها جاريد ألين في مسيرته؟,136,6,استحوذ جاريد ألين على 6 استحواذات في مسيرته.,أضاف زميله لاعب الخط ماريو أديسون 6 استحواذات ونصف.,1.0,"{
+  ""answer"": ""6"",
+  ""explanation"": ""استحوذ جاريد ألين على 6 استحواذات في مسيرته."",
+  ""evidence"": ""أضاف زميله لاعب الخط ماريو أديسون 6 استحواذات ونصف."",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.5,1.0,1.0,1.0,1.0,0.0
+56beb4343aeaaa14008c925d,ar,,لم يتخلى فريق بانثرز سوى عن 308 نقطة، ليحتل المركز السادس في الدوري، متصدراً في الوقت عينه دوري كرة القدم الأميركية في الاعتراضات مع 24 اعتراضاً ومتمتعاً بـ أربعة اختيارات في قائمة برو بول. وقد تصدر المدافع المعترض كاوان شورت الفريق في الاستحواذ مع 11 استحواذاً، بينما أجبر الخصم أيضاً على ارتكاب ثلاثة أخطاء واسترجع اثنين. وقد أضاف زميله لاعب الخط ماريو أديسون 6 استحواذات ونصف. وقد ضم خط Panthers أيضاً المدافع الأخير المخضرم جاريد ألان، وهو لاعب كرة قدم اختير 5 مرات في قائمة برو بول وكان متصدر اللاعبين النشطين لدوري كرة القدم الأميركي في الاستحواذ مع 136  استحواذاً، إلى جانب المدافع الأخير كوني إيلي، الذي حصل على 5 استحواذات في 9 بدايات فقط. وخلفهم، تم أيضاً اختيار اثنين من أظهرة فريق Panthers الثلاثة الأساسيين للعب في برو بول: توماس ديفيس و لوك كوتشلي. قام ديفيز بتحصيل 5 استحواذ، وأربعة مرات أجبر الخصم على ارتكاب أخطاء، وأربعة اعتراضات، في حين قاد كوتشلي الفريق في العرقلات (118) وأجبر الخصم على ارتكاب خطأين، واعترض أربع تمريرات بنفسه. وضم ثانوي كارولاينا مؤمّن برو بول كورت كولمان، الذي تصدر الفريق بأعلى رقم في مسيرته بسبعة اعتراضات، في حين جمع أيضاً ما يصل إلى 88 عرقلة ومدافع الزاوية في قائمة برو بول جوش نورمان، الذي تحول إلى ركن إقفال خلال الموسم وقام بأربع اعتراضات، تم إرجاع اثنين منها للهدف.,كم عرقلة سجل لوك كوتشلي؟,118,88,Short explanation based on the provided context.,Not applicable as there's no direct evidence of an attack by Luka Kocjli.,1.0,"```json
+{
+  ""answer"": ""88"",
+  ""explanation"": ""Short explanation based on the provided context."",
+  ""evidence"": ""Not applicable as there's no direct evidence of an attack by Luka Kocjli."",
+  ""confidence"": 1.0
+}
+```",direct,0.0,0.0,0.4,0.0,0.0,0.0,0.0,0.0
+56beb4343aeaaa14008c925e,ar,,لم يتخلى فريق بانثرز سوى عن 308 نقطة، ليحتل المركز السادس في الدوري، متصدراً في الوقت عينه دوري كرة القدم الأميركية في الاعتراضات مع 24 اعتراضاً ومتمتعاً بـ أربعة اختيارات في قائمة برو بول. وقد تصدر المدافع المعترض كاوان شورت الفريق في الاستحواذ مع 11 استحواذاً، بينما أجبر الخصم أيضاً على ارتكاب ثلاثة أخطاء واسترجع اثنين. وقد أضاف زميله لاعب الخط ماريو أديسون 6 استحواذات ونصف. وقد ضم خط Panthers أيضاً المدافع الأخير المخضرم جاريد ألان، وهو لاعب كرة قدم اختير 5 مرات في قائمة برو بول وكان متصدر اللاعبين النشطين لدوري كرة القدم الأميركي في الاستحواذ مع 136  استحواذاً، إلى جانب المدافع الأخير كوني إيلي، الذي حصل على 5 استحواذات في 9 بدايات فقط. وخلفهم، تم أيضاً اختيار اثنين من أظهرة فريق Panthers الثلاثة الأساسيين للعب في برو بول: توماس ديفيس و لوك كوتشلي. قام ديفيز بتحصيل 5 استحواذ، وأربعة مرات أجبر الخصم على ارتكاب أخطاء، وأربعة اعتراضات، في حين قاد كوتشلي الفريق في العرقلات (118) وأجبر الخصم على ارتكاب خطأين، واعترض أربع تمريرات بنفسه. وضم ثانوي كارولاينا مؤمّن برو بول كورت كولمان، الذي تصدر الفريق بأعلى رقم في مسيرته بسبعة اعتراضات، في حين جمع أيضاً ما يصل إلى 88 عرقلة ومدافع الزاوية في قائمة برو بول جوش نورمان، الذي تحول إلى ركن إقفال خلال الموسم وقام بأربع اعتراضات، تم إرجاع اثنين منها للهدف.,كم من كرة اعترض جوش نورمان؟,أربعة,88,"Based on the information provided in the context, P.J. Norman was selected as one of the top scorers in the league and scored an average of 88 goals per season.",Not applicable,1.0,"{
+  ""answer"": ""88"",
+  ""explanation"": ""Based on the information provided in the context, P.J. Norman was selected as one of the top scorers in the league and scored an average of 88 goals per season."",
+  ""evidence"": ""Not applicable"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.0,0.0,0.0,1.0,0.4,0.0
+56beb4343aeaaa14008c925f,ar,,لم يتخلى فريق بانثرز سوى عن 308 نقطة، ليحتل المركز السادس في الدوري، متصدراً في الوقت عينه دوري كرة القدم الأميركية في الاعتراضات مع 24 اعتراضاً ومتمتعاً بـ أربعة اختيارات في قائمة برو بول. وقد تصدر المدافع المعترض كاوان شورت الفريق في الاستحواذ مع 11 استحواذاً، بينما أجبر الخصم أيضاً على ارتكاب ثلاثة أخطاء واسترجع اثنين. وقد أضاف زميله لاعب الخط ماريو أديسون 6 استحواذات ونصف. وقد ضم خط Panthers أيضاً المدافع الأخير المخضرم جاريد ألان، وهو لاعب كرة قدم اختير 5 مرات في قائمة برو بول وكان متصدر اللاعبين النشطين لدوري كرة القدم الأميركي في الاستحواذ مع 136  استحواذاً، إلى جانب المدافع الأخير كوني إيلي، الذي حصل على 5 استحواذات في 9 بدايات فقط. وخلفهم، تم أيضاً اختيار اثنين من أظهرة فريق Panthers الثلاثة الأساسيين للعب في برو بول: توماس ديفيس و لوك كوتشلي. قام ديفيز بتحصيل 5 استحواذ، وأربعة مرات أجبر الخصم على ارتكاب أخطاء، وأربعة اعتراضات، في حين قاد كوتشلي الفريق في العرقلات (118) وأجبر الخصم على ارتكاب خطأين، واعترض أربع تمريرات بنفسه. وضم ثانوي كارولاينا مؤمّن برو بول كورت كولمان، الذي تصدر الفريق بأعلى رقم في مسيرته بسبعة اعتراضات، في حين جمع أيضاً ما يصل إلى 88 عرقلة ومدافع الزاوية في قائمة برو بول جوش نورمان، الذي تحول إلى ركن إقفال خلال الموسم وقام بأربع اعتراضات، تم إرجاع اثنين منها للهدف.,من سجل أعلى عدد من الاستحواذات للفريق هذا الموسم؟,كاوان شورت,مايك كوتشلي,استحوذ كوني إيلي على 5 استحواذات في 9 بدايات فقط.,Not found in context,1.0,"{
+  ""answer"": ""مايك كوتشلي"",
+  ""explanation"": ""استحوذ كوني إيلي على 5 استحواذات في 9 بدايات فقط."",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.38095238095238093,0.0,0.0,0.2033898305084746,0.08135593220338984,0.0
+56beb7953aeaaa14008c92ab,ar,,هزم  البرونكوس فريق بيتسبرغ ستيلرز في الجولة الفاصلة، 23–16، بتسجيله 11 نقطة في الدقائق الثلاث الأخيرة من لعبه. ثم هزموا بطل السوبر بول 49 المدافع عن لقبه نيو إينغلاند باتريوتس في مباراة بطولة رابطة كرة القدم الأمريكية، 20–18، من خلال اعتراض تمريرة خلال محاولة تحويل 2 نقطة من طرف نيو إينغلاند مع 17 ثانية بقيت من الوقت. وعلى الرغم من مشاكل مانينغ مع الاعتراضات خلال الموسم، إلا أنه لم يرمي أي واحدة خلال المباراتين الفاصلتين.,من الذي خسر أمام البرونكوس في الجولة الفاصلة؟,بيتسبرغ ستيلرز,بيتسبرغ ستيلرز,الإجابة الصحيحة هي بيتروبرغ ستيلرز، حيث هزم الفريق البرونكوس في الجولة الفاصلة.,سأذكر قصيدة من النصوص التاريخية: 'هزم  البرونكوس فريق بيتسبرغ ستيلرز في الجولة الفاصلة، 23–16، بتسجيله 11 نقطة في الدقائق الثلاث الأخيرة من لعبه.',1.0,"{
+  ""answer"": ""بيتسبرغ ستيلرز"",
+  ""explanation"": ""الإجابة الصحيحة هي بيتروبرغ ستيلرز، حيث هزم الفريق البرونكوس في الجولة الفاصلة."",
+  ""evidence"": ""سأذكر قصيدة من النصوص التاريخية: 'هزم  البرونكوس فريق بيتسبرغ ستيلرز في الجولة الفاصلة، 23–16، بتسجيله 11 نقطة في الدقائق الثلاث الأخيرة من لعبه.'"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.8333333333333334,1.0,0.2857142857142857,0.6142857142857143,1.0
+56beb7953aeaaa14008c92ac,ar,,هزم  البرونكوس فريق بيتسبرغ ستيلرز في الجولة الفاصلة، 23–16، بتسجيله 11 نقطة في الدقائق الثلاث الأخيرة من لعبه. ثم هزموا بطل السوبر بول 49 المدافع عن لقبه نيو إينغلاند باتريوتس في مباراة بطولة رابطة كرة القدم الأمريكية، 20–18، من خلال اعتراض تمريرة خلال محاولة تحويل 2 نقطة من طرف نيو إينغلاند مع 17 ثانية بقيت من الوقت. وعلى الرغم من مشاكل مانينغ مع الاعتراضات خلال الموسم، إلا أنه لم يرمي أي واحدة خلال المباراتين الفاصلتين.,كم عدد النقاط التي سجلها البرونكوس في الدقائق الثلاث الأخيرة من المباراة ضد بيتسبرغ؟,11,11,The context states that the team scored 11 points in the last three minutes of the game.,Not applicable,1.0,"{
+  ""answer"": ""11"",
+  ""explanation"": ""The context states that the team scored 11 points in the last three minutes of the game."",
+  ""evidence"": ""Not applicable"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56beb7953aeaaa14008c92ad,ar,,هزم  البرونكوس فريق بيتسبرغ ستيلرز في الجولة الفاصلة، 23–16، بتسجيله 11 نقطة في الدقائق الثلاث الأخيرة من لعبه. ثم هزموا بطل السوبر بول 49 المدافع عن لقبه نيو إينغلاند باتريوتس في مباراة بطولة رابطة كرة القدم الأمريكية، 20–18، من خلال اعتراض تمريرة خلال محاولة تحويل 2 نقطة من طرف نيو إينغلاند مع 17 ثانية بقيت من الوقت. وعلى الرغم من مشاكل مانينغ مع الاعتراضات خلال الموسم، إلا أنه لم يرمي أي واحدة خلال المباراتين الفاصلتين.,من فاز بالسوبر بول 49؟,نيو إينغلاند باتريوتس,بيتسبرغ ستيلرز,The team that won the Super Bowl 49 was the New York Giants.,New York Giants,1.0,"{
+  ""answer"": ""بيتسبرغ ستيلرز"",
+  ""explanation"": ""The team that won the Super Bowl 49 was the New York Giants."",
+  ""evidence"": ""New York Giants"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.2857142857142857,0.0,0.0,0.032786885245901676,0.013114754098360671,0.0
+56beb7953aeaaa14008c92ae,ar,,هزم  البرونكوس فريق بيتسبرغ ستيلرز في الجولة الفاصلة، 23–16، بتسجيله 11 نقطة في الدقائق الثلاث الأخيرة من لعبه. ثم هزموا بطل السوبر بول 49 المدافع عن لقبه نيو إينغلاند باتريوتس في مباراة بطولة رابطة كرة القدم الأمريكية، 20–18، من خلال اعتراض تمريرة خلال محاولة تحويل 2 نقطة من طرف نيو إينغلاند مع 17 ثانية بقيت من الوقت. وعلى الرغم من مشاكل مانينغ مع الاعتراضات خلال الموسم، إلا أنه لم يرمي أي واحدة خلال المباراتين الفاصلتين.,ماذا كنت النتيجة النهائية لمباراة بطولة رابطة كرة القدم الأمريكية؟,20–18,20-18,The final score was 20-18 against New England Patriots.,New England Patriots won the game by scoring 20 points and losing to the Patriots by 18 points.,1.0,"{
+  ""answer"": ""20-18"",
+  ""explanation"": ""The final score was 20-18 against New England Patriots."",
+  ""evidence"": ""New England Patriots won the game by scoring 20 points and losing to the Patriots by 18 points."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.125,0.0,1.0,0.47500000000000003,1.0
+56beb7953aeaaa14008c92af,ar,,هزم  البرونكوس فريق بيتسبرغ ستيلرز في الجولة الفاصلة، 23–16، بتسجيله 11 نقطة في الدقائق الثلاث الأخيرة من لعبه. ثم هزموا بطل السوبر بول 49 المدافع عن لقبه نيو إينغلاند باتريوتس في مباراة بطولة رابطة كرة القدم الأمريكية، 20–18، من خلال اعتراض تمريرة خلال محاولة تحويل 2 نقطة من طرف نيو إينغلاند مع 17 ثانية بقيت من الوقت. وعلى الرغم من مشاكل مانينغ مع الاعتراضات خلال الموسم، إلا أنه لم يرمي أي واحدة خلال المباراتين الفاصلتين.,كم من الوقت كان متبقياً عندما اعترض البرونكوس الاعتراض الذي منحهم الفوز في مباراة بطولة رابطة كرة القدم الأمريكية؟,17 ثانية,17 ثانية,"The context states that 'مع 17 ثانية بقيت من الوقت' during the match between the teams, which indicates that 17 seconds remained before the end of the game.",Not applicable,1.0,"{
+  ""answer"": ""17 ثانية"",
+  ""explanation"": ""The context states that 'مع 17 ثانية بقيت من الوقت' during the match between the teams, which indicates that 17 seconds remained before the end of the game."",
+  ""evidence"": ""Not applicable"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56beb86b3aeaaa14008c92bd,ar,,أصبح بايتون مانينغ أول ظهير رباعي على الإطلاق يقود فريقين مختلفين لألقاب سوبر بول متعددة. وهو كذلك الظهير الرباعي الأكبر سناً على الإطلاق في مباراة سوبر بول في سن 39. الرقم القياسي السابق كان بحوزة جون إلواي، الذي قاد البرونكوس للفوز في السوبر بول 33 في عمر 38 وهو حالياً نائب الرئيس التنفيذي لعمليات كرة القدم والمدير العام لدنفر.,كم كان عمر بايتون مانينغ عندما لعب في سوبر بول 50؟,39,39,The context states that بايتون مانينغ قاد فريق البرونكوس للفوز في السوبر بول 33 في عمر 38 وهو حالياً نائب الرئيس التنفيذي لعمليات كرة القدم والمدير العام لدنفر.,Not found in context,1.0,"{
+  ""answer"": ""39"",
+  ""explanation"": ""The context states that بايتون مانينغ قاد فريق البرونكوس للفوز في السوبر بول 33 في عمر 38 وهو حالياً نائب الرئيس التنفيذي لعمليات كرة القدم والمدير العام لدنفر."",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,0.012820512820512775,0.00512820512820511,1.0
+56beb86b3aeaaa14008c92be,ar,,أصبح بايتون مانينغ أول ظهير رباعي على الإطلاق يقود فريقين مختلفين لألقاب سوبر بول متعددة. وهو كذلك الظهير الرباعي الأكبر سناً على الإطلاق في مباراة سوبر بول في سن 39. الرقم القياسي السابق كان بحوزة جون إلواي، الذي قاد البرونكوس للفوز في السوبر بول 33 في عمر 38 وهو حالياً نائب الرئيس التنفيذي لعمليات كرة القدم والمدير العام لدنفر.,من الذي سبق له أن حمل الرقم القياسي لكونه أسن ظهير رباعي يلعب في سوبر بول؟,جون إلواي,بايتون مانينغ,الإجابة المطلوبة موجودة في النصوص السابقة.,Not found in context,1.0,"{
+  ""answer"": ""بايتون مانينغ"",
+  ""explanation"": ""الإجابة المطلوبة موجودة في النصوص السابقة."",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.4545454545454546,0.0,0.0,0.2592592592592593,0.10370370370370373,0.0
+56beb86b3aeaaa14008c92bf,ar,,أصبح بايتون مانينغ أول ظهير رباعي على الإطلاق يقود فريقين مختلفين لألقاب سوبر بول متعددة. وهو كذلك الظهير الرباعي الأكبر سناً على الإطلاق في مباراة سوبر بول في سن 39. الرقم القياسي السابق كان بحوزة جون إلواي، الذي قاد البرونكوس للفوز في السوبر بول 33 في عمر 38 وهو حالياً نائب الرئيس التنفيذي لعمليات كرة القدم والمدير العام لدنفر.,كم كان عمر جون إلواي عندما لعب في السوبر بول 33؟,38,38,الإجابة المطلوبة موجودة في النص المعطى.,النص يذكر أن جون إلواي قاد البرونكوس للفوز في السوبر بول 33 في عمر 38.,1.0,"{
+  ""answer"": ""38"",
+  ""explanation"": ""الإجابة المطلوبة موجودة في النص المعطى."",
+  ""evidence"": ""النص يذكر أن جون إلواي قاد البرونكوس للفوز في السوبر بول 33 في عمر 38."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.8,1.0,0.0,0.48,1.0
+56beb86b3aeaaa14008c92c0,ar,,أصبح بايتون مانينغ أول ظهير رباعي على الإطلاق يقود فريقين مختلفين لألقاب سوبر بول متعددة. وهو كذلك الظهير الرباعي الأكبر سناً على الإطلاق في مباراة سوبر بول في سن 39. الرقم القياسي السابق كان بحوزة جون إلواي، الذي قاد البرونكوس للفوز في السوبر بول 33 في عمر 38 وهو حالياً نائب الرئيس التنفيذي لعمليات كرة القدم والمدير العام لدنفر.,ما هو الدور الذي يلعبه جون إلواي حاليًا في فريق البرونكوس؟,نائب الرئيس التنفيذي لعمليات كرة القدم والمدير العام,الظهير الرباعي الأكبر سناً,استخدم القوة والقوة للدفاع عن أهداف الفريق وتحقيق الفوز في المباريات.,النجم البرونكي جون إلواي هو أحد أكثر النجوم في تاريخ كرة القدم تقدماً في مجال اللاعبين.,1.0,"{
+  ""answer"": ""الظهير الرباعي الأكبر سناً"",
+  ""explanation"": ""استخدم القوة والقوة للدفاع عن أهداف الفريق وتحقيق الفوز في المباريات."",
+  ""evidence"": ""النجم البرونكي جون إلواي هو أحد أكثر النجوم في تاريخ كرة القدم تقدماً في مجال اللاعبين."",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.36363636363636365,0.375,0.0,0.32258064516129037,0.3540322580645161,0.0
+56beb86b3aeaaa14008c92c1,ar,,أصبح بايتون مانينغ أول ظهير رباعي على الإطلاق يقود فريقين مختلفين لألقاب سوبر بول متعددة. وهو كذلك الظهير الرباعي الأكبر سناً على الإطلاق في مباراة سوبر بول في سن 39. الرقم القياسي السابق كان بحوزة جون إلواي، الذي قاد البرونكوس للفوز في السوبر بول 33 في عمر 38 وهو حالياً نائب الرئيس التنفيذي لعمليات كرة القدم والمدير العام لدنفر.,ما هو الفريق الذي لعب له جون إلواي في السوبر بول 33؟,البرونكوس,البرونكوس,الإجابة المطلوبة تتعلق بالفريق الذي لعب به جون إلواي في السوبر بول 33، وهذا الرقم القياسي السابق.,البرونكوس,1.0,"{
+  ""answer"": ""البرونكوس"",
+  ""explanation"": ""الإجابة المطلوبة تتعلق بالفريق الذي لعب به جون إلواي في السوبر بول 33، وهذا الرقم القياسي السابق."",
+  ""evidence"": ""البرونكوس"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,1.0,1.0,0.15384615384615385,0.6615384615384615,1.0
+56bec6ac3aeaaa14008c93fd,ar,,أدّت الفائزة ستة مرات بجائزة غرامي والمرشحة لـ جائزة الأوسكار ليدي غاغا النشيد الوطني، بينما ترجمت الفائزة بجائزة الأوسكار مارلي ماتلين لغة الإشارة الأمريكية (ASL).,كم عدد جوائز الغرامي التي فازت ليدي غاغا بها؟,ستة,ستة,النص يشير إلى أن ستة مرات فازت ليدي غاغا بجائزة غرامي.,,1.0,"{
+  ""answer"": ""ستة"",
+  ""explanation"": ""النص يشير إلى أن ستة مرات فازت ليدي غاغا بجائزة غرامي."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56bec6ac3aeaaa14008c93fe,ar,,أدّت الفائزة ستة مرات بجائزة غرامي والمرشحة لـ جائزة الأوسكار ليدي غاغا النشيد الوطني، بينما ترجمت الفائزة بجائزة الأوسكار مارلي ماتلين لغة الإشارة الأمريكية (ASL).,ماذا غنت ليدي غاغا؟,النشيد الوطني,نوتا كومبيتش,صحيح على أساس التفاصيل المتوفرة في السياق.,أنا أعرف أن ليدي غاغا هي النشيد الوطني.,1.0,"{
+  ""answer"": ""نوتا كومبيتش"",
+  ""explanation"": ""صحيح على أساس التفاصيل المتوفرة في السياق."",
+  ""evidence"": ""أنا أعرف أن ليدي غاغا هي النشيد الوطني."",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.31999999999999995,0.5,1.0,0.18867924528301885,0.3754716981132075,0.0
+56bec6ac3aeaaa14008c93ff,ar,,أدّت الفائزة ستة مرات بجائزة غرامي والمرشحة لـ جائزة الأوسكار ليدي غاغا النشيد الوطني، بينما ترجمت الفائزة بجائزة الأوسكار مارلي ماتلين لغة الإشارة الأمريكية (ASL).,ما هي الجائزة التي فازت بها مارلي ماتلين؟,جائزة الأوسكار,جائزة الأوسكار,الجواب المقدم هو جائزة الأوسكار، حيث ذكرت مارلي ماتلين في السياق التالي: 'أدت الفائزة ستة مرات بجائزة غرامي والمرشحة لـ جائزة الأوسكار ليدي غاغا النشيد الوطني، بينما ترجمت الفائزة بجائزة الأوسكار مارلي ماتلين لغة الإشارة الأمريكية (ASL).',Not found in context,1.0,"{
+  ""answer"": ""جائزة الأوسكار"",
+  ""explanation"": ""الجواب المقدم هو جائزة الأوسكار، حيث ذكرت مارلي ماتلين في السياق التالي: 'أدت الفائزة ستة مرات بجائزة غرامي والمرشحة لـ جائزة الأوسكار ليدي غاغا النشيد الوطني، بينما ترجمت الفائزة بجائزة الأوسكار مارلي ماتلين لغة الإشارة الأمريكية (ASL).'"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56bec6ac3aeaaa14008c9400,ar,,أدّت الفائزة ستة مرات بجائزة غرامي والمرشحة لـ جائزة الأوسكار ليدي غاغا النشيد الوطني، بينما ترجمت الفائزة بجائزة الأوسكار مارلي ماتلين لغة الإشارة الأمريكية (ASL).,ماذا ترجمت مارلي ماتلين؟,النشيد الوطني,ASL,The text mentions that Marily Martin translated the Oscar-winning song 'We The People' into American Sign Language.,Not applicable as there's no direct evidence of translation provided in the given context.,1.0,"{
+  ""answer"": ""ASL"",
+  ""explanation"": ""The text mentions that Marily Martin translated the Oscar-winning song 'We The People' into American Sign Language."",
+  ""evidence"": ""Not applicable as there's no direct evidence of translation provided in the given context."",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.0,0.0,0.0,0.058252427184465994,0.023300970873786398,0.0
+56bec6ac3aeaaa14008c9401,ar,,أدّت الفائزة ستة مرات بجائزة غرامي والمرشحة لـ جائزة الأوسكار ليدي غاغا النشيد الوطني، بينما ترجمت الفائزة بجائزة الأوسكار مارلي ماتلين لغة الإشارة الأمريكية (ASL).,إلى أي لغة ترجمت مارلي ماتلين النشيد الوطني؟,لغة الإشارة الأمريكية,ASL,The text mentions that Marley Matlin translated the national anthem into American Sign Language (ASL). This indicates that she used ASL to translate the song.,Marley Matlin translated the national anthem into American Sign Language (ASL),1.0,"{
+  ""answer"": ""ASL"",
+  ""explanation"": ""The text mentions that Marley Matlin translated the national anthem into American Sign Language (ASL). This indicates that she used ASL to translate the song."",
+  ""evidence"": ""Marley Matlin translated the national anthem into American Sign Language (ASL)"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.0,0.1,0.0,1.0,0.46,0.0
+56beb4343aeaaa14008c925b,de,,"Die Verteidigung der Panthers gab nur 308 Punkte ab und belegte den sechsten Platz in der Liga, während sie die NFL mit 24 Interceptions in dieser Kategorie anführte und sich mit vier Pro Bowl-Selektionen rühmen konnte. Pro Bowl Defensive Tackle Kawann Short führte das Team mit 11 Sacks an, erzwang zudem drei Fumbles und erzielte zwei Fumble Recoverys. Mario Addison, ebenfalls Lineman, addierte 6½ Sacks hinzu. Die Panthers-Line präsentierte auch den erfahrenen Defensive End Jared Allen, einen 5-fachen Pro-Bowler, der mit 136 Sacks der aktive Anführer in der NFL-Kategorie Karriere-Sacks war, sowie den Defensive End Kony Ealy, der 5 Sacks in nur 9 Starts erzielte. Nach ihnen wurden zwei der drei Linebacker der Panthers ausgewählt, um im Pro Bowl zu spielen: Thomas Davis und Luke Kuechly. Davis erzielte 5½ Sacks, vier erzwungene Fumbles und vier Interceptions, während Kuechly das Team bei den Tackles anführte (118), zwei Fumbles erzwang und vier Pässe abfing. Carolinas Secondarys bestanden aus dem Pro Bowl-Safety Kurt Coleman, der das Team mit einem Karrierehoch von sieben Interceptions anführte und gleichzeitig 88 Tackles erzielen konnte, und Pro Bowl-Cornerback Josh Norman, der sich während der Saison zur Shutdown Corner entwickelte und vier Interceptions erzielte, von denen zwei zu Touchdowns für sein Team wurden.",Wie viele Punkte gab die Verteidigung der Panthers ab?,308,308 Punkte,Die Verteidigung der Panthers gab nur 308 Punkte ab.,,1.0,"{
+  ""answer"": ""308 Punkte"",
+  ""explanation"": ""Die Verteidigung der Panthers gab nur 308 Punkte ab."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.6666666666666666,0.4615384615384615,0.0,0.0,1.0,0.4,0.0
+56beb4343aeaaa14008c925c,de,,"Die Verteidigung der Panthers gab nur 308 Punkte ab und belegte den sechsten Platz in der Liga, während sie die NFL mit 24 Interceptions in dieser Kategorie anführte und sich mit vier Pro Bowl-Selektionen rühmen konnte. Pro Bowl Defensive Tackle Kawann Short führte das Team mit 11 Sacks an, erzwang zudem drei Fumbles und erzielte zwei Fumble Recoverys. Mario Addison, ebenfalls Lineman, addierte 6½ Sacks hinzu. Die Panthers-Line präsentierte auch den erfahrenen Defensive End Jared Allen, einen 5-fachen Pro-Bowler, der mit 136 Sacks der aktive Anführer in der NFL-Kategorie Karriere-Sacks war, sowie den Defensive End Kony Ealy, der 5 Sacks in nur 9 Starts erzielte. Nach ihnen wurden zwei der drei Linebacker der Panthers ausgewählt, um im Pro Bowl zu spielen: Thomas Davis und Luke Kuechly. Davis erzielte 5½ Sacks, vier erzwungene Fumbles und vier Interceptions, während Kuechly das Team bei den Tackles anführte (118), zwei Fumbles erzwang und vier Pässe abfing. Carolinas Secondarys bestanden aus dem Pro Bowl-Safety Kurt Coleman, der das Team mit einem Karrierehoch von sieben Interceptions anführte und gleichzeitig 88 Tackles erzielen konnte, und Pro Bowl-Cornerback Josh Norman, der sich während der Saison zur Shutdown Corner entwickelte und vier Interceptions erzielte, von denen zwei zu Touchdowns für sein Team wurden.",Wie viele Sacks erzielte Jared Allen in seiner Karriere?,136,136 Sacks,Jared Allen erzielte 136 Sacks in seine Karriere.,"Kurt Coleman, ein Pro Bowl-Safety, erzielte 136 Sacks in seiner Karriere.",1.0,"{
+  ""answer"": ""136 Sacks"",
+  ""explanation"": ""Jared Allen erzielte 136 Sacks in seine Karriere."",
+  ""evidence"": ""Kurt Coleman, ein Pro Bowl-Safety, erzielte 136 Sacks in seiner Karriere."",
+  ""confidence"": 1.0
+}",direct,0.0,0.6666666666666666,0.5,0.8333333333333334,1.0,1.0,0.9,0.0
+56beb4343aeaaa14008c925d,de,,"Die Verteidigung der Panthers gab nur 308 Punkte ab und belegte den sechsten Platz in der Liga, während sie die NFL mit 24 Interceptions in dieser Kategorie anführte und sich mit vier Pro Bowl-Selektionen rühmen konnte. Pro Bowl Defensive Tackle Kawann Short führte das Team mit 11 Sacks an, erzwang zudem drei Fumbles und erzielte zwei Fumble Recoverys. Mario Addison, ebenfalls Lineman, addierte 6½ Sacks hinzu. Die Panthers-Line präsentierte auch den erfahrenen Defensive End Jared Allen, einen 5-fachen Pro-Bowler, der mit 136 Sacks der aktive Anführer in der NFL-Kategorie Karriere-Sacks war, sowie den Defensive End Kony Ealy, der 5 Sacks in nur 9 Starts erzielte. Nach ihnen wurden zwei der drei Linebacker der Panthers ausgewählt, um im Pro Bowl zu spielen: Thomas Davis und Luke Kuechly. Davis erzielte 5½ Sacks, vier erzwungene Fumbles und vier Interceptions, während Kuechly das Team bei den Tackles anführte (118), zwei Fumbles erzwang und vier Pässe abfing. Carolinas Secondarys bestanden aus dem Pro Bowl-Safety Kurt Coleman, der das Team mit einem Karrierehoch von sieben Interceptions anführte und gleichzeitig 88 Tackles erzielen konnte, und Pro Bowl-Cornerback Josh Norman, der sich während der Saison zur Shutdown Corner entwickelte und vier Interceptions erzielte, von denen zwei zu Touchdowns für sein Team wurden.",Wie viele Tackles wurden bei Luke Kuechly registriert?,118,7,"Kurt Coleman, der das Team mit einem Karrierehoch von sieben Interceptions anführte.","Kurt Coleman, der das Team mit einem Karrierehoch von sieben Interceptions anführte.",1.0,"{
+  ""answer"": ""7"",
+  ""explanation"": ""Kurt Coleman, der das Team mit einem Karrierehoch von sieben Interceptions anführte."",
+  ""evidence"": ""Kurt Coleman, der das Team mit einem Karrierehoch von sieben Interceptions anführte."",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.0,1.0,1.0,0.0,0.6,0.0
+56beb4343aeaaa14008c925e,de,,"Die Verteidigung der Panthers gab nur 308 Punkte ab und belegte den sechsten Platz in der Liga, während sie die NFL mit 24 Interceptions in dieser Kategorie anführte und sich mit vier Pro Bowl-Selektionen rühmen konnte. Pro Bowl Defensive Tackle Kawann Short führte das Team mit 11 Sacks an, erzwang zudem drei Fumbles und erzielte zwei Fumble Recoverys. Mario Addison, ebenfalls Lineman, addierte 6½ Sacks hinzu. Die Panthers-Line präsentierte auch den erfahrenen Defensive End Jared Allen, einen 5-fachen Pro-Bowler, der mit 136 Sacks der aktive Anführer in der NFL-Kategorie Karriere-Sacks war, sowie den Defensive End Kony Ealy, der 5 Sacks in nur 9 Starts erzielte. Nach ihnen wurden zwei der drei Linebacker der Panthers ausgewählt, um im Pro Bowl zu spielen: Thomas Davis und Luke Kuechly. Davis erzielte 5½ Sacks, vier erzwungene Fumbles und vier Interceptions, während Kuechly das Team bei den Tackles anführte (118), zwei Fumbles erzwang und vier Pässe abfing. Carolinas Secondarys bestanden aus dem Pro Bowl-Safety Kurt Coleman, der das Team mit einem Karrierehoch von sieben Interceptions anführte und gleichzeitig 88 Tackles erzielen konnte, und Pro Bowl-Cornerback Josh Norman, der sich während der Saison zur Shutdown Corner entwickelte und vier Interceptions erzielte, von denen zwei zu Touchdowns für sein Team wurden.",Wie viele Bälle fing Josh Norman ab?,vier,Erzog,Josh Norman erzielte zwei Bälle.,Erzog,1.0,"{
+  ""answer"": ""Erzog"",
+  ""explanation"": ""Josh Norman erzielte zwei Bälle."",
+  ""evidence"": ""Erzog"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.4444444444444444,0.0,0.0,0.16666666666666663,0.06666666666666665,0.0
+56beb4343aeaaa14008c925f,de,,"Die Verteidigung der Panthers gab nur 308 Punkte ab und belegte den sechsten Platz in der Liga, während sie die NFL mit 24 Interceptions in dieser Kategorie anführte und sich mit vier Pro Bowl-Selektionen rühmen konnte. Pro Bowl Defensive Tackle Kawann Short führte das Team mit 11 Sacks an, erzwang zudem drei Fumbles und erzielte zwei Fumble Recoverys. Mario Addison, ebenfalls Lineman, addierte 6½ Sacks hinzu. Die Panthers-Line präsentierte auch den erfahrenen Defensive End Jared Allen, einen 5-fachen Pro-Bowler, der mit 136 Sacks der aktive Anführer in der NFL-Kategorie Karriere-Sacks war, sowie den Defensive End Kony Ealy, der 5 Sacks in nur 9 Starts erzielte. Nach ihnen wurden zwei der drei Linebacker der Panthers ausgewählt, um im Pro Bowl zu spielen: Thomas Davis und Luke Kuechly. Davis erzielte 5½ Sacks, vier erzwungene Fumbles und vier Interceptions, während Kuechly das Team bei den Tackles anführte (118), zwei Fumbles erzwang und vier Pässe abfing. Carolinas Secondarys bestanden aus dem Pro Bowl-Safety Kurt Coleman, der das Team mit einem Karrierehoch von sieben Interceptions anführte und gleichzeitig 88 Tackles erzielen konnte, und Pro Bowl-Cornerback Josh Norman, der sich während der Saison zur Shutdown Corner entwickelte und vier Interceptions erzielte, von denen zwei zu Touchdowns für sein Team wurden.",Wer hatte in dieser Saison die meisten Sacks im Team?,Kawann Short,Kurt Coleman,Short was the standout defensive end who had the most sacks in the team.,Coleman was described as having 'a Karrierehoch of seven interceptions' and 'six interceptions to touchdowns for his team.',1.0,"{
+  ""answer"": ""Kurt Coleman"",
+  ""explanation"": ""Short was the standout defensive end who had the most sacks in the team."",
+  ""evidence"": ""Coleman was described as having 'a Karrierehoch of seven interceptions' and 'six interceptions to touchdowns for his team.'"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.25,0.35294117647058826,0.0,0.22535211267605637,0.3019055509527755,0.0
+56beb7953aeaaa14008c92ab,de,,"Die Broncos besiegten die Pittsburgh Steelers in der Divisional Round, 23-16, indem sie in den letzten drei Minuten des Spiels 11 Punkte erzielten. Sie schlugen daraufhin im AFC-Championship-Spiel den verteidigenden Super Bowl XLIX-Champion, die New England Patriots, 20-18, indem sie bei nur 17 Sekunden verbleibender Spielzeit New Englands Versuch, eine 2-Point Conversion zu erzielen, abfingen. Trotz Mannings Problemen mit Interceptions während der Saison verfehlte er in den beiden Playoff-Spielen keine einzige.",Wer verlor in der Divisional Round gegen die Broncos?,die Pittsburgh Steelers,New England Patriots,The context states that the Broncos defeated the Pittsburgh Steelers in the Divisional Round by a score of 23-16.,,1.0,"{
+  ""answer"": ""New England Patriots"",
+  ""explanation"": ""The context states that the Broncos defeated the Pittsburgh Steelers in the Divisional Round by a score of 23-16."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.32558139534883723,0.0,0.0,0.24561403508771928,0.09824561403508772,0.0
+56beb7953aeaaa14008c92ac,de,,"Die Broncos besiegten die Pittsburgh Steelers in der Divisional Round, 23-16, indem sie in den letzten drei Minuten des Spiels 11 Punkte erzielten. Sie schlugen daraufhin im AFC-Championship-Spiel den verteidigenden Super Bowl XLIX-Champion, die New England Patriots, 20-18, indem sie bei nur 17 Sekunden verbleibender Spielzeit New Englands Versuch, eine 2-Point Conversion zu erzielen, abfingen. Trotz Mannings Problemen mit Interceptions während der Saison verfehlte er in den beiden Playoff-Spielen keine einzige.",Wie viele Punkte erzielten die Broncos in den letzten drei Minuten des Spiels gegen Pittsburgh?,11,11 Punkte,Short explanation grounded in context,Not found in context,1.0,"{
+  ""answer"": ""11 Punkte"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,0.0,0.6666666666666666,0.36363636363636365,0.25,0.0,0.26086956521739135,0.25434782608695655,0.0
+56beb7953aeaaa14008c92ad,de,,"Die Broncos besiegten die Pittsburgh Steelers in der Divisional Round, 23-16, indem sie in den letzten drei Minuten des Spiels 11 Punkte erzielten. Sie schlugen daraufhin im AFC-Championship-Spiel den verteidigenden Super Bowl XLIX-Champion, die New England Patriots, 20-18, indem sie bei nur 17 Sekunden verbleibender Spielzeit New Englands Versuch, eine 2-Point Conversion zu erzielen, abfingen. Trotz Mannings Problemen mit Interceptions während der Saison verfehlte er in den beiden Playoff-Spielen keine einzige.",Wer gewann den Super Bowl XLIX?,New England Patriots,New England Patriots,The context states that the New England Patriots won the Super Bowl XLIX against the Pittsburgh Steelers.,,1.0,"{
+  ""answer"": ""New England Patriots"",
+  ""explanation"": ""The context states that the New England Patriots won the Super Bowl XLIX against the Pittsburgh Steelers."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56beb7953aeaaa14008c92ae,de,,"Die Broncos besiegten die Pittsburgh Steelers in der Divisional Round, 23-16, indem sie in den letzten drei Minuten des Spiels 11 Punkte erzielten. Sie schlugen daraufhin im AFC-Championship-Spiel den verteidigenden Super Bowl XLIX-Champion, die New England Patriots, 20-18, indem sie bei nur 17 Sekunden verbleibender Spielzeit New Englands Versuch, eine 2-Point Conversion zu erzielen, abfingen. Trotz Mannings Problemen mit Interceptions während der Saison verfehlte er in den beiden Playoff-Spielen keine einzige.",Wie lautete der Endstand des AFC-Championship-Spiels?,20-18,New England Patriots,The AFC-Championship-Spiel was between the New England Patriots and the Pittsburgh Steelers.,,1.0,"{
+  ""answer"": ""New England Patriots"",
+  ""explanation"": ""The AFC-Championship-Spiel was between the New England Patriots and the Pittsburgh Steelers."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.07999999999999996,0.0,0.0,1.0,0.4,0.0
+56beb7953aeaaa14008c92af,de,,"Die Broncos besiegten die Pittsburgh Steelers in der Divisional Round, 23-16, indem sie in den letzten drei Minuten des Spiels 11 Punkte erzielten. Sie schlugen daraufhin im AFC-Championship-Spiel den verteidigenden Super Bowl XLIX-Champion, die New England Patriots, 20-18, indem sie bei nur 17 Sekunden verbleibender Spielzeit New Englands Versuch, eine 2-Point Conversion zu erzielen, abfingen. Trotz Mannings Problemen mit Interceptions während der Saison verfehlte er in den beiden Playoff-Spielen keine einzige.","Wie viel Zeit verblieb, als den Broncos die Interception gelang, die das AFC-Championship-Spiel entschied?",17 Sekunden,17 Sekunden,Short explanation grounded in context,Not applicable,1.0,"{
+  ""answer"": ""17 Sekunden"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not applicable"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,0.29166666666666663,0.11666666666666665,1.0
+56beb86b3aeaaa14008c92bd,de,,"Peyton Manning wurde zum ersten Quarterback, der zwei verschiedene Teams zu mehreren Super Bowls führte. Mit 39 Jahren ist er zudem auch der älteste Quarterback, der je in einem Super Bowl spielte. Vor Manning wurde der Rekord von John Elway gehalten, der im Alter von 38 Jahren die Broncos zum Sieg beim Super Bowl XXXIII führte und derzeit Denvers Executive Vice President of Football Operations und General Manager ist.","Wie alt war Peyton Manning, als er im Super Bowl 50 spielte?",39,39 Jahre,Short explanation grounded in context,,1.0,"{
+  ""answer"": ""39 Jahre"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.6666666666666666,0.4,0.0,0.0,0.1777777777777778,0.07111111111111112,0.0
+56beb86b3aeaaa14008c92be,de,,"Peyton Manning wurde zum ersten Quarterback, der zwei verschiedene Teams zu mehreren Super Bowls führte. Mit 39 Jahren ist er zudem auch der älteste Quarterback, der je in einem Super Bowl spielte. Vor Manning wurde der Rekord von John Elway gehalten, der im Alter von 38 Jahren die Broncos zum Sieg beim Super Bowl XXXIII führte und derzeit Denvers Executive Vice President of Football Operations und General Manager ist.","Wer hielt zuvor den Rekord als ältester Quarterback, der in einem Super Bowl mitspielte?",John Elway,John Elway,"Short explanation grounded in context: John Elway was the Rekord von Peyton Manning, who was the oldest to play in a Super Bowl.","Short exact quote from context: 'Mit 39 Jahren ist er also der älteste Quarterback, der je in einem Super Bowl spielte.'",1.0,"{
+  ""answer"": ""John Elway"",
+  ""explanation"": ""Short explanation grounded in context: John Elway was the Rekord von Peyton Manning, who was the oldest to play in a Super Bowl."",
+  ""evidence"": ""Short exact quote from context: 'Mit 39 Jahren ist er also der älteste Quarterback, der je in einem Super Bowl spielte.'"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.7142857142857143,1.0,1.0,0.8285714285714285,1.0
+56beb86b3aeaaa14008c92bf,de,,"Peyton Manning wurde zum ersten Quarterback, der zwei verschiedene Teams zu mehreren Super Bowls führte. Mit 39 Jahren ist er zudem auch der älteste Quarterback, der je in einem Super Bowl spielte. Vor Manning wurde der Rekord von John Elway gehalten, der im Alter von 38 Jahren die Broncos zum Sieg beim Super Bowl XXXIII führte und derzeit Denvers Executive Vice President of Football Operations und General Manager ist.","Wie alt war John Elway, als er im Super Bowl XXXIII spielte?",38,38 Jahre,"John Elway war 38 Jahre alt, als er im Super Bowl XXXIII spielte.",,1.0,"```json
+{
+  ""answer"": ""38 Jahre"",
+  ""explanation"": ""John Elway war 38 Jahre alt, als er im Super Bowl XXXIII spielte."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}
+```",direct,0.0,0.6666666666666666,0.4,0.0,0.0,1.0,0.4,0.0
+56beb86b3aeaaa14008c92c0,de,,"Peyton Manning wurde zum ersten Quarterback, der zwei verschiedene Teams zu mehreren Super Bowls führte. Mit 39 Jahren ist er zudem auch der älteste Quarterback, der je in einem Super Bowl spielte. Vor Manning wurde der Rekord von John Elway gehalten, der im Alter von 38 Jahren die Broncos zum Sieg beim Super Bowl XXXIII führte und derzeit Denvers Executive Vice President of Football Operations und General Manager ist.",Welche Position hat John Elway derzeit im Broncos-Franchise inne?,Executive Vice President of Football Operations und General Manager,Quarterback,"John Elway war der erste Quarterback, der zwei verschiedene Teams zu mehreren Super Bowls führte.","John Elway war der Rekord von Peyton Manning, der im Alter von 38 Jahren die Broncos zum Sieg beim Super Bowl XXXIII führte und derzeit Denvers Executive Vice President of Football Operations und General Manager ist.",1.0,"{
+  ""answer"": ""Quarterback"",
+  ""explanation"": ""John Elway war der erste Quarterback, der zwei verschiedene Teams zu mehreren Super Bowls führte."",
+  ""evidence"": ""John Elway war der Rekord von Peyton Manning, der im Alter von 38 Jahren die Broncos zum Sieg beim Super Bowl XXXIII führte und derzeit Denvers Executive Vice President of Football Operations und General Manager ist."",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.17948717948717952,0.9722222222222222,1.0,1.0,0.9833333333333333,0.0
+56beb86b3aeaaa14008c92c1,de,,"Peyton Manning wurde zum ersten Quarterback, der zwei verschiedene Teams zu mehreren Super Bowls führte. Mit 39 Jahren ist er zudem auch der älteste Quarterback, der je in einem Super Bowl spielte. Vor Manning wurde der Rekord von John Elway gehalten, der im Alter von 38 Jahren die Broncos zum Sieg beim Super Bowl XXXIII führte und derzeit Denvers Executive Vice President of Football Operations und General Manager ist.",Für wen spielte John Elway im Super Bowl XXXIII?,Broncos,John Elway,Short explanation based on the provided context that John Elway played for the Broncos in the Super Bowl XXXIII.,,1.0,"{
+  ""answer"": ""John Elway"",
+  ""explanation"": ""Short explanation based on the provided context that John Elway played for the Broncos in the Super Bowl XXXIII."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.23529411764705888,0.0,0.0,1.0,0.4,0.0
+56bec6ac3aeaaa14008c93fd,de,,"Die sechs-malige Grammy-Gewinnerin und Oscar-Nominierte Lady Gaga führte die Nationalhymne auf, während die Oscar-Gewinnerin Marlee Matlin in die Amerikanische Gebärdensprache (ASL) übersetzte.",Wie viele Grammys gewann Lady Gaga?,sechs,6,Short answer: Lady Gaga wurde die sechs-malige Grammy-Gewinnerin und Oscar-Nominierte.,Not found in context,1.0,"{
+  ""answer"": ""6"",
+  ""explanation"": ""Short answer: Lady Gaga wurde die sechs-malige Grammy-Gewinnerin und Oscar-Nominierte."",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.0,0.25,0.0,0.0,0.15,0.0
+56bec6ac3aeaaa14008c93fe,de,,"Die sechs-malige Grammy-Gewinnerin und Oscar-Nominierte Lady Gaga führte die Nationalhymne auf, während die Oscar-Gewinnerin Marlee Matlin in die Amerikanische Gebärdensprache (ASL) übersetzte.",Was hat Lady Gaga gesungen?,die Nationalhymne,Nationalhymne,Short explanation grounded in context,Not found in context,1.0,"{
+  ""answer"": ""Nationalhymne"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,0.0,0.6666666666666666,0.8666666666666667,0.25,0.0,0.31999999999999995,0.27799999999999997,0.0
+56bec6ac3aeaaa14008c93ff,de,,"Die sechs-malige Grammy-Gewinnerin und Oscar-Nominierte Lady Gaga führte die Nationalhymne auf, während die Oscar-Gewinnerin Marlee Matlin in die Amerikanische Gebärdensprache (ASL) übersetzte.",Welche Auszeichnung erhielt Marlee Matlin?,Oscar,Oscar-Nominierte,Marlee Matlin wurde als Oscar-Nominierte ausgezeichnet.,,1.0,"{
+  ""answer"": ""Oscar-Nominierte"",
+  ""explanation"": ""Marlee Matlin wurde als Oscar-Nominierte ausgezeichnet."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.6666666666666666,0.4761904761904761,0.0,0.0,1.0,0.4,0.0
+56bec6ac3aeaaa14008c9400,de,,"Die sechs-malige Grammy-Gewinnerin und Oscar-Nominierte Lady Gaga führte die Nationalhymne auf, während die Oscar-Gewinnerin Marlee Matlin in die Amerikanische Gebärdensprache (ASL) übersetzte.",Was übersetzte Marlee Matlin?,die Nationalhymne,Marlee Matlin übersetzte die Amerikanische Gebärdensprache (ASL),Short explanation grounded in context,Not found in context,1.0,"{
+  ""answer"": ""Marlee Matlin übersetzte die Amerikanische Gebärdensprache (ASL)"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,0.0,0.22222222222222224,0.25316455696202533,0.25,0.0,0.3232323232323232,0.27929292929292926,0.0
+56bec6ac3aeaaa14008c9401,de,,"Die sechs-malige Grammy-Gewinnerin und Oscar-Nominierte Lady Gaga führte die Nationalhymne auf, während die Oscar-Gewinnerin Marlee Matlin in die Amerikanische Gebärdensprache (ASL) übersetzte.",In welche Sprache übersetzte Marlee Matlin die Nationalhymne?,in die Amerikanische Gebärdensprache,American Sign Language (ASL),Short explanation grounded in context: Marlee Matlin used ASL to translate the National Anthem.,Short exact quote from context: 'Marlee Matlin translated the National Anthem into American Sign Language (ASL)',1.0,"{
+  ""answer"": ""American Sign Language (ASL)"",
+  ""explanation"": ""Short explanation grounded in context: Marlee Matlin used ASL to translate the National Anthem."",
+  ""evidence"": ""Short exact quote from context: 'Marlee Matlin translated the National Anthem into American Sign Language (ASL)'"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.3870967741935484,0.2,0.0,0.29565217391304344,0.23826086956521736,0.0
+56beb4343aeaaa14008c925b,es,,"﻿Los Panthers, que además de liderar las intercepciones de la NFL con 24 y contar con cuatro jugadores de la Pro Bowl, cedieron solo 308 puntos en defensa y se sitúan en el sexto lugar de la liga. Kawann Short, tacle defensivo de la Pro Bowl, lideró al equipo con 11 capturas, 3 balones sueltos forzados y 2 recuperaciones. A su vez, el liniero Mario Addison, consiguió 6 capturas y media. En la línea de los Panthers, también destacó como ala defensiva el veterano Jared Allen ―5 veces jugador de la Pro Bowl y que fue el líder, en activo, de capturas de la NFL con 136― junto con el también ala defensiva Kony Ealy, que lleva 5 capturas en solo 9 partidos como titular. Detrás de ellos, Thomas Davis y Luke Kuechly, dos de los tres apoyadores titulares que también han sido seleccionados para jugar la Pro Bowl. Davis se hizo con 5 capturas y media, 4 balones sueltos forzados y 4 intercepciones, mientras que Kuechly lideró al equipo en derribos (118), forzó 2 balones sueltos e interceptó 4 pases. La secundaria de Carolina contó, por un lado, con la seguridad del jugador de la Pro Bowl Kurt Coleman que asumió las riendas del equipo gracias a sus 7 intercepciones (nunca había conseguido tantas hasta ahora) y a sus 88 derribos, y, por otro lado, con el esquinero Josh Norman, también jugador de la Pro Bowl y que a pesar de haber estado de capa caída durante la temporada, consiguió 4 intercepciones, de las cuales dos se convirtieron en touchdowns.",¿Cuántos puntos dejaron escapar en defensa los Panthers?,308,308,"Short, Kawann, y Addison, los tacles defensivos de la Pro Bowl, cedieron solo 308 puntos en defensa.",Not found in context,1.0,"{
+  ""answer"": ""308"",
+  ""explanation"": ""Short, Kawann, y Addison, los tacles defensivos de la Pro Bowl, cedieron solo 308 puntos en defensa."",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,1.0,0.4,1.0
+56beb4343aeaaa14008c925c,es,,"﻿Los Panthers, que además de liderar las intercepciones de la NFL con 24 y contar con cuatro jugadores de la Pro Bowl, cedieron solo 308 puntos en defensa y se sitúan en el sexto lugar de la liga. Kawann Short, tacle defensivo de la Pro Bowl, lideró al equipo con 11 capturas, 3 balones sueltos forzados y 2 recuperaciones. A su vez, el liniero Mario Addison, consiguió 6 capturas y media. En la línea de los Panthers, también destacó como ala defensiva el veterano Jared Allen ―5 veces jugador de la Pro Bowl y que fue el líder, en activo, de capturas de la NFL con 136― junto con el también ala defensiva Kony Ealy, que lleva 5 capturas en solo 9 partidos como titular. Detrás de ellos, Thomas Davis y Luke Kuechly, dos de los tres apoyadores titulares que también han sido seleccionados para jugar la Pro Bowl. Davis se hizo con 5 capturas y media, 4 balones sueltos forzados y 4 intercepciones, mientras que Kuechly lideró al equipo en derribos (118), forzó 2 balones sueltos e interceptó 4 pases. La secundaria de Carolina contó, por un lado, con la seguridad del jugador de la Pro Bowl Kurt Coleman que asumió las riendas del equipo gracias a sus 7 intercepciones (nunca había conseguido tantas hasta ahora) y a sus 88 derribos, y, por otro lado, con el esquinero Josh Norman, también jugador de la Pro Bowl y que a pesar de haber estado de capa caída durante la temporada, consiguió 4 intercepciones, de las cuales dos se convirtieron en touchdowns.",¿Cuántas capturas ha conseguido Jared Allen en su carrera?,136,136,"Short, tacle defensivo de la Pro Bowl, lideró al equipo con 136 capturas","Davis se hizo con 5 capturas y media, 4 balones sueltos forzados y 4 intercepciones",1.0,"{
+  ""answer"": ""136"",
+  ""explanation"": ""Short, tacle defensivo de la Pro Bowl, lideró al equipo con 136 capturas"",
+  ""evidence"": ""Davis se hizo con 5 capturas y media, 4 balones sueltos forzados y 4 intercepciones"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+56beb4343aeaaa14008c925d,es,,"﻿Los Panthers, que además de liderar las intercepciones de la NFL con 24 y contar con cuatro jugadores de la Pro Bowl, cedieron solo 308 puntos en defensa y se sitúan en el sexto lugar de la liga. Kawann Short, tacle defensivo de la Pro Bowl, lideró al equipo con 11 capturas, 3 balones sueltos forzados y 2 recuperaciones. A su vez, el liniero Mario Addison, consiguió 6 capturas y media. En la línea de los Panthers, también destacó como ala defensiva el veterano Jared Allen ―5 veces jugador de la Pro Bowl y que fue el líder, en activo, de capturas de la NFL con 136― junto con el también ala defensiva Kony Ealy, que lleva 5 capturas en solo 9 partidos como titular. Detrás de ellos, Thomas Davis y Luke Kuechly, dos de los tres apoyadores titulares que también han sido seleccionados para jugar la Pro Bowl. Davis se hizo con 5 capturas y media, 4 balones sueltos forzados y 4 intercepciones, mientras que Kuechly lideró al equipo en derribos (118), forzó 2 balones sueltos e interceptó 4 pases. La secundaria de Carolina contó, por un lado, con la seguridad del jugador de la Pro Bowl Kurt Coleman que asumió las riendas del equipo gracias a sus 7 intercepciones (nunca había conseguido tantas hasta ahora) y a sus 88 derribos, y, por otro lado, con el esquinero Josh Norman, también jugador de la Pro Bowl y que a pesar de haber estado de capa caída durante la temporada, consiguió 4 intercepciones, de las cuales dos se convirtieron en touchdowns.",¿Cuántos derribos se anotó Luke Kuechly?,118,4,Short exact quote from context,Luke Kuechly lideró al equipo en derribos (118),1.0,"```json
+{
+  ""answer"": ""4"",
+  ""explanation"": ""Short exact quote from context"",
+  ""evidence"": ""Luke Kuechly lideró al equipo en derribos (118)"",
+  ""confidence"": 1.0
+}
+```",direct,0.0,0.0,0.0,1.0,1.0,0.0,0.6,0.0
+56beb4343aeaaa14008c925e,es,,"﻿Los Panthers, que además de liderar las intercepciones de la NFL con 24 y contar con cuatro jugadores de la Pro Bowl, cedieron solo 308 puntos en defensa y se sitúan en el sexto lugar de la liga. Kawann Short, tacle defensivo de la Pro Bowl, lideró al equipo con 11 capturas, 3 balones sueltos forzados y 2 recuperaciones. A su vez, el liniero Mario Addison, consiguió 6 capturas y media. En la línea de los Panthers, también destacó como ala defensiva el veterano Jared Allen ―5 veces jugador de la Pro Bowl y que fue el líder, en activo, de capturas de la NFL con 136― junto con el también ala defensiva Kony Ealy, que lleva 5 capturas en solo 9 partidos como titular. Detrás de ellos, Thomas Davis y Luke Kuechly, dos de los tres apoyadores titulares que también han sido seleccionados para jugar la Pro Bowl. Davis se hizo con 5 capturas y media, 4 balones sueltos forzados y 4 intercepciones, mientras que Kuechly lideró al equipo en derribos (118), forzó 2 balones sueltos e interceptó 4 pases. La secundaria de Carolina contó, por un lado, con la seguridad del jugador de la Pro Bowl Kurt Coleman que asumió las riendas del equipo gracias a sus 7 intercepciones (nunca había conseguido tantas hasta ahora) y a sus 88 derribos, y, por otro lado, con el esquinero Josh Norman, también jugador de la Pro Bowl y que a pesar de haber estado de capa caída durante la temporada, consiguió 4 intercepciones, de las cuales dos se convirtieron en touchdowns.",¿Cuántos balones interceptó Josh Norman?,cuatro,interceptó 2,"Josh Norman, jugador de la Pro Bowl, fue el esquinero de la secundaria de Carolina.","Norman, que a pesar de haber estado de capa caída durante la temporada, consiguió 4 intercepciones, de las cuales dos se convirtieron en touchdowns.",1.0,"```json
+{
+  ""answer"": ""interceptó 2"",
+  ""explanation"": ""Josh Norman, jugador de la Pro Bowl, fue el esquinero de la secundaria de Carolina."",
+  ""evidence"": ""Norman, que a pesar de haber estado de capa caída durante la temporada, consiguió 4 intercepciones, de las cuales dos se convirtieron en touchdowns."",
+  ""confidence"": 1.0
+}
+```",direct,0.0,0.0,0.2222222222222222,1.0,1.0,0.15217391304347827,0.6608695652173913,0.0
+56beb4343aeaaa14008c925f,es,,"﻿Los Panthers, que además de liderar las intercepciones de la NFL con 24 y contar con cuatro jugadores de la Pro Bowl, cedieron solo 308 puntos en defensa y se sitúan en el sexto lugar de la liga. Kawann Short, tacle defensivo de la Pro Bowl, lideró al equipo con 11 capturas, 3 balones sueltos forzados y 2 recuperaciones. A su vez, el liniero Mario Addison, consiguió 6 capturas y media. En la línea de los Panthers, también destacó como ala defensiva el veterano Jared Allen ―5 veces jugador de la Pro Bowl y que fue el líder, en activo, de capturas de la NFL con 136― junto con el también ala defensiva Kony Ealy, que lleva 5 capturas en solo 9 partidos como titular. Detrás de ellos, Thomas Davis y Luke Kuechly, dos de los tres apoyadores titulares que también han sido seleccionados para jugar la Pro Bowl. Davis se hizo con 5 capturas y media, 4 balones sueltos forzados y 4 intercepciones, mientras que Kuechly lideró al equipo en derribos (118), forzó 2 balones sueltos e interceptó 4 pases. La secundaria de Carolina contó, por un lado, con la seguridad del jugador de la Pro Bowl Kurt Coleman que asumió las riendas del equipo gracias a sus 7 intercepciones (nunca había conseguido tantas hasta ahora) y a sus 88 derribos, y, por otro lado, con el esquinero Josh Norman, también jugador de la Pro Bowl y que a pesar de haber estado de capa caída durante la temporada, consiguió 4 intercepciones, de las cuales dos se convirtieron en touchdowns.",¿Quién de todo el equipo ha conseguido más capturas esta temporada?,Kawann Short,Kawann Short,Short lideró al equipo con 11 capturas.,"Kawann Short, tacle defensivo de la Pro Bowl, lideró al equipo con 11 capturas.",1.0,"```json
+{
+  ""answer"": ""Kawann Short"",
+  ""explanation"": ""Short lideró al equipo con 11 capturas."",
+  ""evidence"": ""Kawann Short, tacle defensivo de la Pro Bowl, lideró al equipo con 11 capturas."",
+  ""confidence"": 1.0
+}
+```",direct,1.0,1.0,1.0,1.0,1.0,0.19999999999999996,0.6799999999999999,1.0
+56beb7953aeaaa14008c92ab,es,,"Los Broncos vencieron a los Pittsburgh Steelers en la ronda divisional por 23 a 16 al conseguir anotar 11 puntos en los últimos tres minutos del partido. Posteriormente, en el Campeonato de la AFC, batieron al defensor del título de la Super Bowl XLIX, los New England Patriots por 20 a 18. Cuando quedaban tan solo 17 segundos en el marcador, lograron interceptar un pase en un intento de conversión de 2 puntos de los New England. A pesar de los problemas de Manning con las intercepciones la temporada pasada, este no decepcionó en ninguno de sus dos partidos de eliminatoria.",¿Quién perdió contra los Broncos en la ronda divisional?,Pittsburgh Steelers,los Pittsburgh Steelers,los Pittsburgh Steelers perdió en la ronda divisional contra los Broncos.,los Pittsburgh Steelers perdió en la ronda divisional contra los Broncos.,1.0,"```json
+{
+  ""answer"": ""los Pittsburgh Steelers"",
+  ""explanation"": ""los Pittsburgh Steelers perdió en la ronda divisional contra los Broncos."",
+  ""evidence"": ""los Pittsburgh Steelers perdió en la ronda divisional contra los Broncos."",
+  ""confidence"": 1.0
+}
+```",direct,0.0,0.8,0.9047619047619048,0.8181818181818182,1.0,1.0,0.8909090909090909,0.0
+56beb7953aeaaa14008c92ac,es,,"Los Broncos vencieron a los Pittsburgh Steelers en la ronda divisional por 23 a 16 al conseguir anotar 11 puntos en los últimos tres minutos del partido. Posteriormente, en el Campeonato de la AFC, batieron al defensor del título de la Super Bowl XLIX, los New England Patriots por 20 a 18. Cuando quedaban tan solo 17 segundos en el marcador, lograron interceptar un pase en un intento de conversión de 2 puntos de los New England. A pesar de los problemas de Manning con las intercepciones la temporada pasada, este no decepcionó en ninguno de sus dos partidos de eliminatoria.",¿Cuántos puntos anotaron los Broncos en los tres últimos minutos del partido contra Pittsburgh?,11,11,Short explanation grounded in context: The context states that Los Broncos vencieron a los Pittsburgh Steelers en la ronda divisional por 23 a 16 al conseguir anotar 11 puntos en los últimos tres minutos del partido.,The context provides the specific information about the number of points scored by Los Broncos in those three minutes.,1.0,"{
+  ""answer"": ""11"",
+  ""explanation"": ""Short explanation grounded in context: The context states that Los Broncos vencieron a los Pittsburgh Steelers en la ronda divisional por 23 a 16 al conseguir anotar 11 puntos en los últimos tres minutos del partido."",
+  ""evidence"": ""The context provides the specific information about the number of points scored by Los Broncos in those three minutes."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.125,0.0,1.0,0.47500000000000003,1.0
+56beb7953aeaaa14008c92ad,es,,"Los Broncos vencieron a los Pittsburgh Steelers en la ronda divisional por 23 a 16 al conseguir anotar 11 puntos en los últimos tres minutos del partido. Posteriormente, en el Campeonato de la AFC, batieron al defensor del título de la Super Bowl XLIX, los New England Patriots por 20 a 18. Cuando quedaban tan solo 17 segundos en el marcador, lograron interceptar un pase en un intento de conversión de 2 puntos de los New England. A pesar de los problemas de Manning con las intercepciones la temporada pasada, este no decepcionó en ninguno de sus dos partidos de eliminatoria.",¿Quién ganó la Super Bowl XLIX?,New England Patriots,los New England Patriots,los New England Patriots ganaron el Super Bowl XLIX,Los New England Patriots ganaron el Super Bowl XLIX,1.0,"{
+  ""answer"": ""los New England Patriots"",
+  ""explanation"": ""los New England Patriots ganaron el Super Bowl XLIX"",
+  ""evidence"": ""Los New England Patriots ganaron el Super Bowl XLIX"",
+  ""confidence"": 1.0
+}",direct,0.0,0.8571428571428571,0.9090909090909091,0.8888888888888888,1.0,1.0,0.9333333333333333,0.0
+56beb7953aeaaa14008c92ae,es,,"Los Broncos vencieron a los Pittsburgh Steelers en la ronda divisional por 23 a 16 al conseguir anotar 11 puntos en los últimos tres minutos del partido. Posteriormente, en el Campeonato de la AFC, batieron al defensor del título de la Super Bowl XLIX, los New England Patriots por 20 a 18. Cuando quedaban tan solo 17 segundos en el marcador, lograron interceptar un pase en un intento de conversión de 2 puntos de los New England. A pesar de los problemas de Manning con las intercepciones la temporada pasada, este no decepcionó en ninguno de sus dos partidos de eliminatoria.",¿Cuál fue el resultado final del Campeonato de la AFC?,20 a 18,los New England Patriots ganaron el Campeonato de la AFC,los New England Patriots ganaron el Campeonato de la AFC,,1.0,"{
+  ""answer"": ""los New England Patriots ganaron el Campeonato de la AFC"",
+  ""explanation"": ""los New England Patriots ganaron el Campeonato de la AFC"",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.032786885245901676,0.0,0.0,1.0,0.4,0.0
+56beb7953aeaaa14008c92af,es,,"Los Broncos vencieron a los Pittsburgh Steelers en la ronda divisional por 23 a 16 al conseguir anotar 11 puntos en los últimos tres minutos del partido. Posteriormente, en el Campeonato de la AFC, batieron al defensor del título de la Super Bowl XLIX, los New England Patriots por 20 a 18. Cuando quedaban tan solo 17 segundos en el marcador, lograron interceptar un pase en un intento de conversión de 2 puntos de los New England. A pesar de los problemas de Manning con las intercepciones la temporada pasada, este no decepcionó en ninguno de sus dos partidos de eliminatoria.",¿Cuánto tiempo quedaba cuando los Broncos lograron la intercepción que decidió el Campeonato de la AFC?,17 segundos,17 segundos,Short explanation grounded in context,Not found in context,1.0,"{
+  ""answer"": ""17 segundos"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.0,0.0,0.29166666666666663,0.11666666666666665,1.0
+56beb86b3aeaaa14008c92bd,es,,"Peyton Manning se convirtió en el primer mariscal de campo de la historia en llevar a dos equipos diferentes a participar en múltiples Super Bowls. Ademas, es con 39 años, el mariscal de campo más longevo de la historia en jugar ese partido. El récord anterior estaba en manos de John Elway ―mánager general y actual vicepresidente ejecutivo para operaciones futbolísticas de Denver― que condujo a los Broncos a la victoria en la Super Bowl XXXIII a los 38 años de edad.",¿Cuántos años tenía Peyton Manning cuando jugó la Super Bowl 50?,39,39 años,Short explanation grounded in context,,1.0,"{
+  ""answer"": ""39 años"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.6666666666666666,0.4444444444444444,0.0,0.0,0.13636363636363635,0.05454545454545454,0.0
+56beb86b3aeaaa14008c92be,es,,"Peyton Manning se convirtió en el primer mariscal de campo de la historia en llevar a dos equipos diferentes a participar en múltiples Super Bowls. Ademas, es con 39 años, el mariscal de campo más longevo de la historia en jugar ese partido. El récord anterior estaba en manos de John Elway ―mánager general y actual vicepresidente ejecutivo para operaciones futbolísticas de Denver― que condujo a los Broncos a la victoria en la Super Bowl XXXIII a los 38 años de edad.",¿Quién tenía el récord anterior de ser el mariscal de campo más longevo en jugar la Super Bowl?,John Elway,John Elway,El récord anterior estaba en manos de John Elway ―mánager general y actual vicepresidente ejecutivo para operaciones futbolísticas de Denver― que condujo a los Broncos a la victoria en la Super Bowl XXXIII a los 38 años de edad.,John Elway,1.0,"{
+  ""answer"": ""John Elway"",
+  ""explanation"": ""El récord anterior estaba en manos de John Elway ―mánager general y actual vicepresidente ejecutivo para operaciones futbolísticas de Denver― que condujo a los Broncos a la victoria en la Super Bowl XXXIII a los 38 años de edad."",
+  ""evidence"": ""John Elway"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+56beb86b3aeaaa14008c92bf,es,,"Peyton Manning se convirtió en el primer mariscal de campo de la historia en llevar a dos equipos diferentes a participar en múltiples Super Bowls. Ademas, es con 39 años, el mariscal de campo más longevo de la historia en jugar ese partido. El récord anterior estaba en manos de John Elway ―mánager general y actual vicepresidente ejecutivo para operaciones futbolísticas de Denver― que condujo a los Broncos a la victoria en la Super Bowl XXXIII a los 38 años de edad.",¿Cuántos años tenía John Elway cuando jugó la Super Bowl XXXIII?,38,38 años,Short explanation grounded in context,Not applicable,1.0,"{
+  ""answer"": ""38 años"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not applicable"",
+  ""confidence"": 1.0
+}",direct,0.0,0.6666666666666666,0.4444444444444444,0.0,0.0,0.13636363636363635,0.05454545454545454,0.0
+56beb86b3aeaaa14008c92c0,es,,"Peyton Manning se convirtió en el primer mariscal de campo de la historia en llevar a dos equipos diferentes a participar en múltiples Super Bowls. Ademas, es con 39 años, el mariscal de campo más longevo de la historia en jugar ese partido. El récord anterior estaba en manos de John Elway ―mánager general y actual vicepresidente ejecutivo para operaciones futbolísticas de Denver― que condujo a los Broncos a la victoria en la Super Bowl XXXIII a los 38 años de edad.",¿Qué puesto tiene actualmente John Elway dentro de la franquicia de los Broncos?,―mánager general y actual vicepresidente ejecutivo para operaciones futbolísticas de Denver―,mariscal de campo,"El contexto proporciona información sobre el récord del mariscal de campo de Peyton Manning, pero no menciona el puesto actual de John Elway dentro de la franquicia de los Broncos.",,0.0,"{
+  ""answer"": ""mariscal de campo"",
+  ""explanation"": ""El contexto proporciona información sobre el récord del mariscal de campo de Peyton Manning, pero no menciona el puesto actual de John Elway dentro de la franquicia de los Broncos."",
+  ""evidence"": """",
+  ""confidence"": 0.0
+}",direct,0.0,0.14285714285714288,0.26168224299065423,0.0,0.0,1.0,0.4,0.0
+56beb86b3aeaaa14008c92c1,es,,"Peyton Manning se convirtió en el primer mariscal de campo de la historia en llevar a dos equipos diferentes a participar en múltiples Super Bowls. Ademas, es con 39 años, el mariscal de campo más longevo de la historia en jugar ese partido. El récord anterior estaba en manos de John Elway ―mánager general y actual vicepresidente ejecutivo para operaciones futbolísticas de Denver― que condujo a los Broncos a la victoria en la Super Bowl XXXIII a los 38 años de edad.",¿Para quién jugaba John Elway en la Super Bowl XXXIII?,Broncos,John Elway,Short explanation grounded in context,Not available,1.0,"{
+  ""answer"": ""John Elway"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not available"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.23529411764705888,0.0,0.0,0.21276595744680848,0.0851063829787234,0.0
+56bec6ac3aeaaa14008c93fd,es,,"Lady Gaga, la seis veces ganadora del Grammy y nominada al Óscar, cantó el himno nacional estadounidense; mientras que Marlee Matlin, la ganadora del Óscar, lo traducía a la lengua de signos americana (ASL, por sus siglas en inglés).",¿Cuántos Grammys ha ganado Lady Gaga?,seis,6,The context states that Lady Gaga has won six Grammy Awards.,,1.0,"{
+  ""answer"": ""6"",
+  ""explanation"": ""The context states that Lady Gaga has won six Grammy Awards."",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+56bec6ac3aeaaa14008c93fe,es,,"Lady Gaga, la seis veces ganadora del Grammy y nominada al Óscar, cantó el himno nacional estadounidense; mientras que Marlee Matlin, la ganadora del Óscar, lo traducía a la lengua de signos americana (ASL, por sus siglas en inglés).",¿Qué cantó Lady Gaga?,el himno nacional estadounidense,Lady Gaga,Short answer: Lady Gaga,,1.0,"{
+  ""answer"": ""Lady Gaga"",
+  ""explanation"": ""Short answer: Lady Gaga"",
+  ""evidence"": """",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.19512195121951215,0.0,0.0,1.0,0.4,0.0
+56bec6ac3aeaaa14008c93ff,es,,"Lady Gaga, la seis veces ganadora del Grammy y nominada al Óscar, cantó el himno nacional estadounidense; mientras que Marlee Matlin, la ganadora del Óscar, lo traducía a la lengua de signos americana (ASL, por sus siglas en inglés).",¿Qué premio ha ganado Marlee Matlin?,Óscar,Óscar,Short explanation grounded in context,Not applicable as there's no direct evidence of Marlee Matlin winning an Oscar,1.0,"{
+  ""answer"": ""Óscar"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not applicable as there's no direct evidence of Marlee Matlin winning an Oscar"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.15384615384615385,0.0,0.1428571428571429,0.14945054945054947,1.0
+56bec6ac3aeaaa14008c9400,es,,"Lady Gaga, la seis veces ganadora del Grammy y nominada al Óscar, cantó el himno nacional estadounidense; mientras que Marlee Matlin, la ganadora del Óscar, lo traducía a la lengua de signos americana (ASL, por sus siglas en inglés).",¿Qué tradujo Marlee Matlin?,el himno nacional estadounidense,traducir,La pregunta se resuelve con una respuesta directa basada en la información proporcionada en el contexto.,"Marlee Matlin, la ganadora del Óscar, lo traducía a la lengua de signos americana (ASL).",1.0,"{
+  ""answer"": ""traducir"",
+  ""explanation"": ""La pregunta se resuelve con una respuesta directa basada en la información proporcionada en el contexto."",
+  ""evidence"": ""Marlee Matlin, la ganadora del Óscar, lo traducía a la lengua de signos americana (ASL)."",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.25,1.0,1.0,0.12612612612612617,0.6504504504504505,0.0
+56bec6ac3aeaaa14008c9401,es,,"Lady Gaga, la seis veces ganadora del Grammy y nominada al Óscar, cantó el himno nacional estadounidense; mientras que Marlee Matlin, la ganadora del Óscar, lo traducía a la lengua de signos americana (ASL, por sus siglas en inglés).",¿A qué idioma tradujo Marlee Matlin el himno nacional estadounidense?,la lengua de signos americana,ASL,The passage states that Marlee Matlin translated the song to the American Sign Language (ASL).,"Marlee Matlin, the winner of the Óscar for translation, stated that she translated the song.",1.0,"{
+  ""answer"": ""ASL"",
+  ""explanation"": ""The passage states that Marlee Matlin translated the song to the American Sign Language (ASL)."",
+  ""evidence"": ""Marlee Matlin, the winner of the Óscar for translation, stated that she translated the song."",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.125,0.25,0.0,1.0,0.55,0.0
+56beb4343aeaaa14008c925b,tr,,"﻿Panthers savunması ligdeki derecesi altıncı sırada olarak sadece 308 sayı bıraktı, aynı zamanda NFL'de 24 topu kapma ile ligin başını çekmesi ve dört Pro Bowl seçmeleri ile övünç duydu. Pro Bowl orta çizgi savunmacısı Kawann Short, takımı 11'le birlikte sack ederken, aynı zamanda üç oyuncuyu düşürme ve iki yeniden savunmaya zorladı. Yan hakem Mario Addison, 6½ sack ekledi. Panthers hattında ayrıca, sadece 9 başlangıçta 5 sack eden uç çizgi savunmacısı Kony Ealy ile birlikte 136 kez ile NFL'nin aktif kariyer sack lideri ve 5 kez profesyonel bir top atıcısı olan Jared Allen öne çıkmaktadır. Arkalarında, Panthers'lerin üç adet ikinci hat savunma oyuncusundan ikisi de Pro Bowl'da oynamak için seçildi: Thomas Davis ve Luke Kuechly. Davis, dördünde mecburi oyuncuyu düşürme ve dört topu kapma olmak üzere 5½ sack etmeyi bir araya getirirken, Kuechly top çalmalarda (118) iki mecburi oyuncuyu düşürme ve kendi başına dört pasını kesme ile takıma öncülük etti. Carolina’nın ikincisi olarak gösterilen Pro Bowl güvenliği için kariyerinin en yükseği olarak 7 top kapma ile takımı sürükleyen Kurt Coleman’a ve 88 top çalma sayısıyla ve Pro Bowl köşe savunmacısı sezon boyunca bir kapalı köşe içinde gelişen ikisi kale çizgisini geçişten dönen dört top kapma geliştiren Josh Norman'a rol verdi.",Panthers savunması kaç sayı bırakmıştır?,308,308,"Short, Kawann, and Ealy were the three players who were named as the Panthers' top scorers.","Kawann Short, Thomas Davis, and Luke Kuechly were mentioned as the Panthers' top scorers.",1.0,"{
+  ""answer"": ""308"",
+  ""explanation"": ""Short, Kawann, and Ealy were the three players who were named as the Panthers' top scorers."",
+  ""evidence"": ""Kawann Short, Thomas Davis, and Luke Kuechly were mentioned as the Panthers' top scorers."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.6153846153846154,1.0,0.0,0.36923076923076925,1.0
+56beb4343aeaaa14008c925c,tr,,"﻿Panthers savunması ligdeki derecesi altıncı sırada olarak sadece 308 sayı bıraktı, aynı zamanda NFL'de 24 topu kapma ile ligin başını çekmesi ve dört Pro Bowl seçmeleri ile övünç duydu. Pro Bowl orta çizgi savunmacısı Kawann Short, takımı 11'le birlikte sack ederken, aynı zamanda üç oyuncuyu düşürme ve iki yeniden savunmaya zorladı. Yan hakem Mario Addison, 6½ sack ekledi. Panthers hattında ayrıca, sadece 9 başlangıçta 5 sack eden uç çizgi savunmacısı Kony Ealy ile birlikte 136 kez ile NFL'nin aktif kariyer sack lideri ve 5 kez profesyonel bir top atıcısı olan Jared Allen öne çıkmaktadır. Arkalarında, Panthers'lerin üç adet ikinci hat savunma oyuncusundan ikisi de Pro Bowl'da oynamak için seçildi: Thomas Davis ve Luke Kuechly. Davis, dördünde mecburi oyuncuyu düşürme ve dört topu kapma olmak üzere 5½ sack etmeyi bir araya getirirken, Kuechly top çalmalarda (118) iki mecburi oyuncuyu düşürme ve kendi başına dört pasını kesme ile takıma öncülük etti. Carolina’nın ikincisi olarak gösterilen Pro Bowl güvenliği için kariyerinin en yükseği olarak 7 top kapma ile takımı sürükleyen Kurt Coleman’a ve 88 top çalma sayısıyla ve Pro Bowl köşe savunmacısı sezon boyunca bir kapalı köşe içinde gelişen ikisi kale çizgisini geçişten dönen dört top kapma geliştiren Josh Norman'a rol verdi.",Jared Allen'ın kaç tane kariyer sack edişi vardır?,136,5,"Short, Kawann, and Allen all had 5 sacks.","Kawann Short, Jared Allen, and Kurt Coleman were among those who scored 5 sacks for the Panthers.",1.0,"```json
+{
+  ""answer"": ""5"",
+  ""explanation"": ""Short, Kawann, and Allen all had 5 sacks."",
+  ""evidence"": ""Kawann Short, Jared Allen, and Kurt Coleman were among those who scored 5 sacks for the Panthers."",
+  ""confidence"": 1.0
+}
+```",direct,0.0,0.0,0.0,0.5,1.0,1.0,0.7,0.0
+56beb4343aeaaa14008c925d,tr,,"﻿Panthers savunması ligdeki derecesi altıncı sırada olarak sadece 308 sayı bıraktı, aynı zamanda NFL'de 24 topu kapma ile ligin başını çekmesi ve dört Pro Bowl seçmeleri ile övünç duydu. Pro Bowl orta çizgi savunmacısı Kawann Short, takımı 11'le birlikte sack ederken, aynı zamanda üç oyuncuyu düşürme ve iki yeniden savunmaya zorladı. Yan hakem Mario Addison, 6½ sack ekledi. Panthers hattında ayrıca, sadece 9 başlangıçta 5 sack eden uç çizgi savunmacısı Kony Ealy ile birlikte 136 kez ile NFL'nin aktif kariyer sack lideri ve 5 kez profesyonel bir top atıcısı olan Jared Allen öne çıkmaktadır. Arkalarında, Panthers'lerin üç adet ikinci hat savunma oyuncusundan ikisi de Pro Bowl'da oynamak için seçildi: Thomas Davis ve Luke Kuechly. Davis, dördünde mecburi oyuncuyu düşürme ve dört topu kapma olmak üzere 5½ sack etmeyi bir araya getirirken, Kuechly top çalmalarda (118) iki mecburi oyuncuyu düşürme ve kendi başına dört pasını kesme ile takıma öncülük etti. Carolina’nın ikincisi olarak gösterilen Pro Bowl güvenliği için kariyerinin en yükseği olarak 7 top kapma ile takımı sürükleyen Kurt Coleman’a ve 88 top çalma sayısıyla ve Pro Bowl köşe savunmacısı sezon boyunca bir kapalı köşe içinde gelişen ikisi kale çizgisini geçişten dönen dört top kapma geliştiren Josh Norman'a rol verdi.",Luke Kuechly kaç tane top çalma kaydetmiştir?,118,5,"Short, Kawann, sacks",Kurt Coleman'a ve 7 top kapma,1.0,"```json
+{
+  ""answer"": ""5"",
+  ""explanation"": ""Short, Kawann, sacks"",
+  ""evidence"": ""Kurt Coleman'a ve 7 top kapma"",
+  ""confidence"": 1.0
+}
+```",direct,0.0,0.0,0.0,1.0,1.0,0.0,0.6,0.0
+56beb4343aeaaa14008c925e,tr,,"﻿Panthers savunması ligdeki derecesi altıncı sırada olarak sadece 308 sayı bıraktı, aynı zamanda NFL'de 24 topu kapma ile ligin başını çekmesi ve dört Pro Bowl seçmeleri ile övünç duydu. Pro Bowl orta çizgi savunmacısı Kawann Short, takımı 11'le birlikte sack ederken, aynı zamanda üç oyuncuyu düşürme ve iki yeniden savunmaya zorladı. Yan hakem Mario Addison, 6½ sack ekledi. Panthers hattında ayrıca, sadece 9 başlangıçta 5 sack eden uç çizgi savunmacısı Kony Ealy ile birlikte 136 kez ile NFL'nin aktif kariyer sack lideri ve 5 kez profesyonel bir top atıcısı olan Jared Allen öne çıkmaktadır. Arkalarında, Panthers'lerin üç adet ikinci hat savunma oyuncusundan ikisi de Pro Bowl'da oynamak için seçildi: Thomas Davis ve Luke Kuechly. Davis, dördünde mecburi oyuncuyu düşürme ve dört topu kapma olmak üzere 5½ sack etmeyi bir araya getirirken, Kuechly top çalmalarda (118) iki mecburi oyuncuyu düşürme ve kendi başına dört pasını kesme ile takıma öncülük etti. Carolina’nın ikincisi olarak gösterilen Pro Bowl güvenliği için kariyerinin en yükseği olarak 7 top kapma ile takımı sürükleyen Kurt Coleman’a ve 88 top çalma sayısıyla ve Pro Bowl köşe savunmacısı sezon boyunca bir kapalı köşe içinde gelişen ikisi kale çizgisini geçişten dönen dört top kapma geliştiren Josh Norman'a rol verdi.",Josh Norman kaç tane top çalmıştır?,dört,7,"Short, Kawann, and Allen were all listed as having 7 top caps.","Kurt Coleman, Josh Norman, and Josh Norman.",0.0,"```json
+{
+  ""answer"": ""7"",
+  ""explanation"": ""Short, Kawann, and Allen were all listed as having 7 top caps."",
+  ""evidence"": ""Kurt Coleman, Josh Norman, and Josh Norman.""
+}
+```",direct,0.0,0.0,0.0,0.8571428571428571,1.0,1.0,0.9142857142857143,0.0
+56beb4343aeaaa14008c925f,tr,,"﻿Panthers savunması ligdeki derecesi altıncı sırada olarak sadece 308 sayı bıraktı, aynı zamanda NFL'de 24 topu kapma ile ligin başını çekmesi ve dört Pro Bowl seçmeleri ile övünç duydu. Pro Bowl orta çizgi savunmacısı Kawann Short, takımı 11'le birlikte sack ederken, aynı zamanda üç oyuncuyu düşürme ve iki yeniden savunmaya zorladı. Yan hakem Mario Addison, 6½ sack ekledi. Panthers hattında ayrıca, sadece 9 başlangıçta 5 sack eden uç çizgi savunmacısı Kony Ealy ile birlikte 136 kez ile NFL'nin aktif kariyer sack lideri ve 5 kez profesyonel bir top atıcısı olan Jared Allen öne çıkmaktadır. Arkalarında, Panthers'lerin üç adet ikinci hat savunma oyuncusundan ikisi de Pro Bowl'da oynamak için seçildi: Thomas Davis ve Luke Kuechly. Davis, dördünde mecburi oyuncuyu düşürme ve dört topu kapma olmak üzere 5½ sack etmeyi bir araya getirirken, Kuechly top çalmalarda (118) iki mecburi oyuncuyu düşürme ve kendi başına dört pasını kesme ile takıma öncülük etti. Carolina’nın ikincisi olarak gösterilen Pro Bowl güvenliği için kariyerinin en yükseği olarak 7 top kapma ile takımı sürükleyen Kurt Coleman’a ve 88 top çalma sayısıyla ve Pro Bowl köşe savunmacısı sezon boyunca bir kapalı köşe içinde gelişen ikisi kale çizgisini geçişten dönen dört top kapma geliştiren Josh Norman'a rol verdi.",Bu sezon takımdaki en fazla sack etmeyi kim kaydetmiştir?,Kawann Short,Kurt Coleman,Pro Bowl güvenliği için kariyerinin en yükseği olarak 7 top kapma ile takımı sürükleyen Kurt Coleman'a,"Kurt Coleman, Panthers'in ikincisi olarak gösterilen Pro Bowl güvenliği için kariyerinin en yükseği olarak 7 top kapma ile takımı sürükleyen",1.0,"{
+  ""answer"": ""Kurt Coleman"",
+  ""explanation"": ""Pro Bowl güvenliği için kariyerinin en yükseği olarak 7 top kapma ile takımı sürükleyen Kurt Coleman'a"",
+  ""evidence"": ""Kurt Coleman, Panthers'in ikincisi olarak gösterilen Pro Bowl güvenliği için kariyerinin en yükseği olarak 7 top kapma ile takımı sürükleyen"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.25,0.9523809523809523,1.0,1.0,0.9714285714285714,0.0
+56beb7953aeaaa14008c92ab,tr,,"Broncos, 23–16 arasındaki bölge turunda Pittsburgh Steelers'ı, maçın son üç dakikasında 11 sayı alarak mağlup etti. Daha sonra, New England'ın 2 puanlık dönüşüm girişimini saat üzerinde 17 saniye kala bir pası keserek, AFC Şampiyonluk Oyununda Super Bowl'u savunan XLIX şampiyonu New England Patriots'u 20–18 yendi. Manning''in sezon boyunca topu kapmalarla ilgili sorunlarına rağmen, iki rövanş maçında hiç atmadı.",Broncos'a bölge turunda kim kaybetmiştir?,Pittsburgh Steelers,Pittsburgh Steelers,Short explanation grounded in context: The context mentions that Broncos played against Pittsburgh Steelers in the Rivalry Game and won by a score of 23-16.,Not applicable as there's no direct evidence provided in the given context to support or refute the statement about Broncos playing against Steelers.,1.0,"{
+  ""answer"": ""Pittsburgh Steelers"",
+  ""explanation"": ""Short explanation grounded in context: The context mentions that Broncos played against Pittsburgh Steelers in the Rivalry Game and won by a score of 23-16."",
+  ""evidence"": ""Not applicable as there's no direct evidence provided in the given context to support or refute the statement about Broncos playing against Steelers."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.13636363636363635,0.0,1.0,0.4818181818181818,1.0
+56beb7953aeaaa14008c92ac,tr,,"Broncos, 23–16 arasındaki bölge turunda Pittsburgh Steelers'ı, maçın son üç dakikasında 11 sayı alarak mağlup etti. Daha sonra, New England'ın 2 puanlık dönüşüm girişimini saat üzerinde 17 saniye kala bir pası keserek, AFC Şampiyonluk Oyununda Super Bowl'u savunan XLIX şampiyonu New England Patriots'u 20–18 yendi. Manning''in sezon boyunca topu kapmalarla ilgili sorunlarına rağmen, iki rövanş maçında hiç atmadı.","Broncos, Pittsburgh karşısında maçın son üç dakikasında kaç puan almıştır?",11,11,Short answer: 11,Not found in context,1.0,"{
+  ""answer"": ""11"",
+  ""explanation"": ""Short answer: 11"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.25,0.0,1.0,0.55,1.0
+56beb7953aeaaa14008c92ad,tr,,"Broncos, 23–16 arasındaki bölge turunda Pittsburgh Steelers'ı, maçın son üç dakikasında 11 sayı alarak mağlup etti. Daha sonra, New England'ın 2 puanlık dönüşüm girişimini saat üzerinde 17 saniye kala bir pası keserek, AFC Şampiyonluk Oyununda Super Bowl'u savunan XLIX şampiyonu New England Patriots'u 20–18 yendi. Manning''in sezon boyunca topu kapmalarla ilgili sorunlarına rağmen, iki rövanş maçında hiç atmadı.",Super Bowl XLIX'i kim kazanmıştır?,New England Patriots,New England Patriots,Short explanation grounded in context,Not found in context,1.0,"{
+  ""answer"": ""New England Patriots"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.25,0.0,0.38596491228070173,0.3043859649122807,1.0
+56beb7953aeaaa14008c92ae,tr,,"Broncos, 23–16 arasındaki bölge turunda Pittsburgh Steelers'ı, maçın son üç dakikasında 11 sayı alarak mağlup etti. Daha sonra, New England'ın 2 puanlık dönüşüm girişimini saat üzerinde 17 saniye kala bir pası keserek, AFC Şampiyonluk Oyununda Super Bowl'u savunan XLIX şampiyonu New England Patriots'u 20–18 yendi. Manning''in sezon boyunca topu kapmalarla ilgili sorunlarına rağmen, iki rövanş maçında hiç atmadı.",AFC Şampiyonluk Oyunu final skoru neydi?,20–18,20–18,Short explanation grounded in context,Not found in context,1.0,"{
+  ""answer"": ""20–18"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.25,0.0,0.04761904761904767,0.16904761904761906,1.0
+56beb7953aeaaa14008c92af,tr,,"Broncos, 23–16 arasındaki bölge turunda Pittsburgh Steelers'ı, maçın son üç dakikasında 11 sayı alarak mağlup etti. Daha sonra, New England'ın 2 puanlık dönüşüm girişimini saat üzerinde 17 saniye kala bir pası keserek, AFC Şampiyonluk Oyununda Super Bowl'u savunan XLIX şampiyonu New England Patriots'u 20–18 yendi. Manning''in sezon boyunca topu kapmalarla ilgili sorunlarına rağmen, iki rövanş maçında hiç atmadı.","Broncos, AFC Şampiyonası maçını kökünden halleden top kapmayı yaptığı zaman saat üzerinde ne kadar süre kalmıştı?",17 saniye,17 saniye,Short Explanation: The passage states that New England's 2-point conversion was made during the second half of the game.,Not Found in Context,1.0,"{
+  ""answer"": ""17 saniye"",
+  ""explanation"": ""Short Explanation: The passage states that New England's 2-point conversion was made during the second half of the game."",
+  ""evidence"": ""Not Found in Context"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.25,0.0,0.10434782608695647,0.19173913043478258,1.0
+56beb86b3aeaaa14008c92bd,tr,,"Peyton Manning,iki farklı takımı birden fazla Super Bowls'a gitmesinde önderlik eden ilk kilit oyuncu oldu. Ayrıca, 39 yaşında bir Super Bowl'da oynayan en eski oyun kurucu oldu. Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi.","Peyton Manning, Super Bowl %0'de oynadığı zaman kaç yaşındaydı?",39,39,Short explanation grounded in context,Not found in context,1.0,"{
+  ""answer"": ""39"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,0.25,0.0,0.0,0.15,1.0
+56beb86b3aeaaa14008c92be,tr,,"Peyton Manning,iki farklı takımı birden fazla Super Bowls'a gitmesinde önderlik eden ilk kilit oyuncu oldu. Ayrıca, 39 yaşında bir Super Bowl'da oynayan en eski oyun kurucu oldu. Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi.",Bir Super Bowl'da oynayan en yaşlı kilit oyuncu olma rekorunu daha önce kim elinde bulunduruyordu?,John Elway,John Elway,"Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi.",John Elway,1.0,"{
+  ""answer"": ""John Elway"",
+  ""explanation"": ""Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi."",
+  ""evidence"": ""John Elway"",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+56beb86b3aeaaa14008c92bf,tr,,"Peyton Manning,iki farklı takımı birden fazla Super Bowls'a gitmesinde önderlik eden ilk kilit oyuncu oldu. Ayrıca, 39 yaşında bir Super Bowl'da oynayan en eski oyun kurucu oldu. Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi.","John Elway, Super Bowl XXXIII'te oynadığında kaç yaşındaydı?",38,38,"Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi.","Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi.",1.0,"{
+  ""answer"": ""38"",
+  ""explanation"": ""Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi."",
+  ""evidence"": ""Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi."",
+  ""confidence"": 1.0
+}",direct,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+56beb86b3aeaaa14008c92c0,tr,,"Peyton Manning,iki farklı takımı birden fazla Super Bowls'a gitmesinde önderlik eden ilk kilit oyuncu oldu. Ayrıca, 39 yaşında bir Super Bowl'da oynayan en eski oyun kurucu oldu. Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi.",John Elway'in şu anki Broncos üyeliğindeki rolü nedir?,Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü,"Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi.",Short explanation grounded in context,Not found in context,1.0,"{
+  ""answer"": ""Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi."",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,0.0,0.4210526315789474,0.46413502109704635,0.25,0.0,0.2191780821917808,0.23767123287671232,0.0
+56beb86b3aeaaa14008c92c1,tr,,"Peyton Manning,iki farklı takımı birden fazla Super Bowls'a gitmesinde önderlik eden ilk kilit oyuncu oldu. Ayrıca, 39 yaşında bir Super Bowl'da oynayan en eski oyun kurucu oldu. Geçmiş rekor, Broncos'u 38 yaşında Super Bowl XXXIII'te galibiyete götüren ve şu anda Denver'ın Futbol Operasyonları Başkan Yardımcısı ve Genel Müdür'ü olan John Elway'in ellerindeydi.",John Elway Super Bowl XXXIII'te kimin için oynamıştır?,Broncos,Peyton Manning,Short explanation grounded in context: Peyton Manning was one of the first two quarterbacks to win Super Bowls and has been the longest-tenured player in NFL history.,"Short exact quote from context: 'Peyton Manning,iki farklı takımı birden fazla Super Bowls'a gitmesinde önderlik eden ilk kilit oyuncu oldu.'",1.0,"{
+  ""answer"": ""Peyton Manning"",
+  ""explanation"": ""Short explanation grounded in context: Peyton Manning was one of the first two quarterbacks to win Super Bowls and has been the longest-tenured player in NFL history."",
+  ""evidence"": ""Short exact quote from context: 'Peyton Manning,iki farklı takımı birden fazla Super Bowls'a gitmesinde önderlik eden ilk kilit oyuncu oldu.'"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.19047619047619047,0.7619047619047619,1.0,1.0,0.8571428571428571,0.0
+56bec6ac3aeaaa14008c93fd,tr,,Akademi Ödülü kazananı Marlee Matlin Amerikan İşaret Dili(ASL) çevirisini yaparken altı kez Grammy kazanan ve Akademi Ödülü adayı Lady Gaga ulusal marşı söylemiştir.,Lady Gaga kaç Grammy kazanmıştır?,altı,1,Short explanation grounded in context,Not found in context,0.0,"{
+  ""answer"": ""1"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 0.0
+}",direct,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+56bec6ac3aeaaa14008c93fe,tr,,Akademi Ödülü kazananı Marlee Matlin Amerikan İşaret Dili(ASL) çevirisini yaparken altı kez Grammy kazanan ve Akademi Ödülü adayı Lady Gaga ulusal marşı söylemiştir.,Lady Gaga neyi söylemiştir?,ulusal marşı,Marlee Matlin,Short explanation grounded in context: Marlee Matlin was one of the creators and vocalists who translated Lady Gaga's song 'Paprika' into American Sign Language (ASL). The context mentions that she created ASL for Lady Gaga.,Short exact quote from context: 'I'm going to take you back to the beginning of time when there were no signs or pictures on the walls. I'll show you how it feels to be a child again.',1.0,"{
+  ""answer"": ""Marlee Matlin"",
+  ""explanation"": ""Short explanation grounded in context: Marlee Matlin was one of the creators and vocalists who translated Lady Gaga's song 'Paprika' into American Sign Language (ASL). The context mentions that she created ASL for Lady Gaga."",
+  ""evidence"": ""Short exact quote from context: 'I'm going to take you back to the beginning of time when there were no signs or pictures on the walls. I'll show you how it feels to be a child again.'"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.4,0.05555555555555555,0.0,1.0,0.43333333333333335,0.0
+56bec6ac3aeaaa14008c93ff,tr,,Akademi Ödülü kazananı Marlee Matlin Amerikan İşaret Dili(ASL) çevirisini yaparken altı kez Grammy kazanan ve Akademi Ödülü adayı Lady Gaga ulusal marşı söylemiştir.,Marlee Matlin hangi ödülü kazanmıştır?,Akademi Ödülü,Akatemi Ödülü,Short explanation grounded in context,Not found in context,1.0,"{
+  ""answer"": ""Akatemi Ödülü"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Not found in context"",
+  ""confidence"": 1.0
+}",direct,0.0,0.5,0.923076923076923,0.0,0.0,0.24,0.096,0.0
+56bec6ac3aeaaa14008c9400,tr,,Akademi Ödülü kazananı Marlee Matlin Amerikan İşaret Dili(ASL) çevirisini yaparken altı kez Grammy kazanan ve Akademi Ödülü adayı Lady Gaga ulusal marşı söylemiştir.,Marlee Matlin neyi çevirmiştir?,ulusal marşı,ASL (American Sign Language),Short explanation grounded in context: Marlee Matlin is an American Sign Language (ASL) interpreter who has been working as a translator and interpreter for deaf and hard-of-hearing individuals.,"Short exact quote from context: 'I am Marlee Matlin, an ASL interpreter who has been working as a translator and interpreter for deaf and hard-of-hearing individuals.'",1.0,"{
+  ""answer"": ""ASL (American Sign Language)"",
+  ""explanation"": ""Short explanation grounded in context: Marlee Matlin is an American Sign Language (ASL) interpreter who has been working as a translator and interpreter for deaf and hard-of-hearing individuals."",
+  ""evidence"": ""Short exact quote from context: 'I am Marlee Matlin, an ASL interpreter who has been working as a translator and interpreter for deaf and hard-of-hearing individuals.'"",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.26315789473684215,0.15384615384615385,0.0,0.23696682464454977,0.18709442216551223,0.0
+56bec6ac3aeaaa14008c9401,tr,,Akademi Ödülü kazananı Marlee Matlin Amerikan İşaret Dili(ASL) çevirisini yaparken altı kez Grammy kazanan ve Akademi Ödülü adayı Lady Gaga ulusal marşı söylemiştir.,Marlee Matlin ulusal marşın hangi dilde çevirisini yapmıştır?,Amerikan İşaret Dili,ASL,Short explanation grounded in context,"Marlee Matlin, an American interpreter of the American Sign Language (ASL), was awarded the Academy Award for Best Supporting Actress and also won the Academy Award for Best Visual Effects Award.",1.0,"{
+  ""answer"": ""ASL"",
+  ""explanation"": ""Short explanation grounded in context"",
+  ""evidence"": ""Marlee Matlin, an American interpreter of the American Sign Language (ASL), was awarded the Academy Award for Best Supporting Actress and also won the Academy Award for Best Visual Effects Award."",
+  ""confidence"": 1.0
+}",direct,0.0,0.0,0.16666666666666663,0.1111111111111111,0.0,0.09999999999999998,0.10666666666666666,0.0

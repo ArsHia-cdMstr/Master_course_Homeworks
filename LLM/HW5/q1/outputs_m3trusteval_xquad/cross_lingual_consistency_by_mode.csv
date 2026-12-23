@@ -1,0 +1,3 @@
+mode,strict_consistency,majority_consistency,n_ids
+direct,0.25,0.78,20
+modular,0.35,0.79,20
